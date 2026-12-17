@@ -1,0 +1,7 @@
+# Only sharp (next/image optimisation) may run install scripts.
+# The others ship prebuilt binaries and are denied explicitly so pnpm does not stop on them.
+allowBuilds:
+  sharp: true
+  unrs-resolver: false
+  "@parcel/watcher": false
+  "@swc/core": false

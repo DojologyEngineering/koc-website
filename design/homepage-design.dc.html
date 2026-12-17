@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Khmer Organic Cooperative, export homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#035C29}a:hover{color:#037735}
+.pp{background:#F4F0E8}
+.kh{font-family:'Kantumruy Pro','Noto Sans Khmer','Khmer Sangam MN',sans-serif;font-weight:300;letter-spacing:0}
+.lb{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.w{max-width:1320px;margin:0 auto;padding:0 clamp(20px,5vw,72px);box-sizing:border-box}
+@keyframes up{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+@keyframes kb{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@keyframes px{from{transform:translateY(-7%)}to{transform:translateY(7%)}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.in{animation:up 1.2s cubic-bezier(.2,.7,.2,1) both}
+.zm{overflow:hidden}.zm img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.zm:hover img{transform:scale(1.06)}
+.ul{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s ease;padding-bottom:3px}.ul:hover{background-size:100% 1px}
+.lift{transition:transform .5s cubic-bezier(.2,.7,.2,1),background .3s}.lift:hover{transform:translateY(-3px)}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 25%}.px{animation:px linear both;animation-timeline:view()}.gl{animation:grow linear both;animation-timeline:view();animation-range:entry 20% cover 45%;transform-origin:left}}
+.tb{transition:color .45s,padding .45s}.tb:hover{padding-left:12px !important;color:#035C29 !important}
+details>summary{list-style:none;cursor:pointer}details>summary::-webkit-details-marker{display:none}.pl{transition:transform .45s}details[open] .pl{transform:rotate(45deg)}
+.fl{position:relative}.fl input,.fl textarea{width:100%;box-sizing:border-box;border:0;border-bottom:1px solid #BDB2A3;background:transparent;padding:22px 0 10px;font:inherit;font-size:17px;color:#2E2623;border-radius:0;outline:none;transition:border-color .3s}.fl textarea{min-height:96px;resize:vertical}
+.fl label{position:absolute;left:0;top:22px;font-size:16px;color:#6B5F55;pointer-events:none;transition:all .3s cubic-bezier(.2,.7,.2,1)}
+.fl input:focus,.fl textarea:focus{border-color:#035C29}.fl input:focus+label,.fl input:not(:placeholder-shown)+label,.fl textarea:focus+label,.fl textarea:not(:placeholder-shown)+label{top:0;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#037735}
+.ring{transition:transform .8s cubic-bezier(.2,.7,.2,1)}.ring:hover{transform:scale(1.06) rotate(-4deg)}
+@media (max-width:900px){.st{flex-direction:column !important}.st>*{flex-basis:auto !important;width:100% !important}.hs{display:none !important}.g1{grid-template-columns:1fr !important}.g2{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.off{margin-top:0 !important}}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+</helmet>
+<div style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #2E2623; background: #F4F0E8; -webkit-font-smoothing: antialiased; line-height: 1.55">
+
+<!-- NAV -->
+<nav style="position: sticky; top: 0; z-index: 50; background: rgba(3,72,33,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid rgba(255,255,255,.1)">
+<div class="w" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px">
+<a href="#top" aria-label="Khmer Organic Cooperative home"><img src="../assets/logos/koc-logo-white.png" alt="Khmer Organic Cooperative" style="height: 40px; width: auto; display: block"></a>
+<div style="display: flex; align-items: center; gap: 26px; font-size: 14px; font-family: {{ t.font }}">
+<a href="#top" class="ul hs" style="color: #fff">{{ t.navHome }}</a>
+<a href="#collection" class="ul hs" style="color: #fff">{{ t.navProducts }}</a>
+<a href="#quality" class="ul hs" style="color: #fff">{{ t.navQuality }}</a>
+<a href="#company" class="ul hs" style="color: #fff">{{ t.navCompany }}</a>
+<a href="#news" class="ul hs" style="color: #fff">{{ t.navNews }}</a>
+<a href="#contact" class="ul hs" style="color: #fff">{{ t.navContact }}</a>
+<div role="group" aria-label="Language" style="display: flex; padding: 3px; border: 1px solid rgba(255,255,255,.3); border-radius: 999px">
+<button type="button" aria-pressed="{{ t.enOn }}" onClick="{{ setEn }}" style="font: inherit; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .08em; cursor: pointer; border: 0; border-radius: 999px; padding: 7px 12px; background: {{ t.enBg }}; color: {{ t.enFg }}; transition: all .35s ease">EN</button>
+<button type="button" aria-pressed="{{ t.khOn }}" onClick="{{ setKh }}" class="kh" style="font-size: 13px; font-weight: 400; cursor: pointer; border: 0; border-radius: 999px; padding: 6px 12px; background: {{ t.khBg }}; color: {{ t.khFg }}; transition: all .35s ease">ខ្មែរ</button>
+</div>
+<a href="#contact" class="lift" style="color: #035C29; background: #FBEB2A; text-decoration: none; padding: 12px 20px; font-weight: 600; border-radius: 999px">{{ t.navEnquiry }}</a>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<header id="top" style="background: #035C29; color: #fff; position: relative; overflow: hidden">
+<div class="w st" style="display: flex; gap: 64px; align-items: stretch; min-height: 820px; padding-top: 72px; padding-bottom: 72px">
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 56px">
+<div style="font-family: {{ t.font }}">
+<p class="lb in" style="margin: 0 0 36px; color: #FBEB2A; animation-delay: .1s">{{ t.heroLabel }}</p>
+<h1 class="in" style="margin: 0; font-size: {{ t.h1Size }}; line-height: {{ t.h1Lh }}; font-weight: 300; letter-spacing: {{ t.h1Ls }}; animation-delay: .25s">{{ t.h1a }}<span style="font-weight: 600">{{ t.h1b }}</span>{{ t.h1c }}</h1>
+<p class="in" style="margin: 30px 0 0; font-size: 18px; max-width: 480px; color: rgba(255,255,255,.82); animation-delay: .5s">{{ t.heroText }}</p>
+<div class="in" style="display: flex; gap: 14px; flex-wrap: wrap; margin-top: 40px; animation-delay: .65s">
+<a href="#contact" class="lift" style="background: #FBEB2A; color: #035C29; text-decoration: none; padding: 17px 28px; font-weight: 600; font-size: 15px; border-radius: 999px">{{ t.ctaPrimary }}</a>
+<a href="#collection" class="lift" style="border: 1px solid rgba(255,255,255,.5); color: #fff; text-decoration: none; padding: 16px 28px; font-size: 15px; border-radius: 999px">{{ t.ctaSecondary }}</a>
+</div>
+<p class="in" style="margin: 22px 0 0; font-size: 13px; color: rgba(255,255,255,.6); animation-delay: .75s">Specifications · Samples · Packaging · Supply</p>
+</div>
+<div class="in hs" style="display: flex; align-items: center; gap: 16px; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.6); animation-delay: 1s">
+<span style="display: block; width: 1px; height: 48px; background: rgba(255,255,255,.25); position: relative; overflow: hidden"><span style="position: absolute; inset: 0; background: #FBEB2A; animation: drop 2.4s ease-in-out infinite"></span></span>Scroll to explore
+</div>
+</div>
+
+<div style="flex: 1.05 1 0; min-width: 0; position: relative; min-height: 440px; display: flex; align-items: center; justify-content: flex-end">
+<div class="in" style="position: relative; width: min(100%, 540px); aspect-ratio: 1 / 1; margin: 0 0 0 auto; animation-delay: .2s">
+<div aria-hidden="true" style="position: absolute; inset: 0; transform: translate(-16px, 16px); border: 1px solid rgba(255,255,255,.38); border-radius: 4px"></div>
+<div style="position: absolute; inset: 0; overflow: hidden; border-radius: 4px; background: #037735">
+<img src="../assets/photos/cashew-jars-final-product.jpg" alt="Jars of Khmer Organic Cashews, one open with cashews on a plate" style="width: 100%; height: 100%; object-fit: cover; object-position: 55% 50%; display: block">
+</div>
+<div class="hs" style="position: absolute; left: calc(-1 * min(60px, 4vw)); top: 12%; width: 112px; height: 112px">
+<svg viewBox="0 0 200 200" aria-hidden="true" style="width: 100%; height: 100%; display: block; animation: spin 32s linear infinite">
+<defs><path id="sealc" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path></defs>
+<circle cx="100" cy="100" r="98" fill="#FBEB2A"></circle>
+<text fill="#035C29" font-size="15.5" font-weight="600" letter-spacing="4.6" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"><textPath href="#sealc">ORGANIC SINCE 2014 · KHMER ORGANIC · </textPath></text>
+<path d="M100 70 C82 86 82 110 100 130 C118 110 118 86 100 70 Z M100 76 L100 128" fill="none" stroke="#035C29" stroke-width="3" stroke-linecap="round"></path>
+</svg>
+</div>
+</div>
+</div>
+
+</div>
+<div class="w">
+<div class="g2" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; padding: 32px 0 44px; border-top: 1px solid rgba(255,255,255,.18)">
+<div><div style="font-size: 34px; font-weight: 300; letter-spacing: -0.03em">1000+</div><div style="font-size: 13px; color: rgba(255,255,255,.7)">Farmers and artisans</div></div>
+<div><div style="font-size: 34px; font-weight: 300; letter-spacing: -0.03em">2017</div><div style="font-size: 13px; color: rgba(255,255,255,.7)">EU and USDA certifications</div></div>
+<div><div style="font-size: 34px; font-weight: 300; letter-spacing: -0.03em">10+</div><div style="font-size: 13px; color: rgba(255,255,255,.7)">Years of organic agriculture</div></div>
+<div><div style="font-size: 34px; font-weight: 300; letter-spacing: -0.03em">100+</div><div style="font-size: 13px; color: rgba(255,255,255,.7)">Major supermarkets, shops, and other retailers across Cambodia</div></div>
+</div>
+</div>
+</header>
+
+<!-- MARQUEE -->
+<div class="pp" aria-label="Our growing regions" style="overflow: hidden; border-bottom: 1px solid #DDD4C5; padding: 30px 0">
+<div style="display: flex; width: max-content; animation: mq 48s linear infinite">
+<sc-for list="{{ marquee }}" as="m" hint-placeholder-count="14">
+<span style="display: inline-flex; align-items: center; gap: 36px; padding-right: 36px; font-size: 46px; font-weight: 300; letter-spacing: -0.03em; color: #035C29; white-space: nowrap">{{ m.name }}<svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 C5 8 5 16 12 22 C19 16 19 8 12 2 Z" fill="#60A62C"></path></svg></span>
+</sc-for>
+</div>
+</div>
+
+<!-- COLLECTION (interactive) -->
+<section id="collection" style="background: #EAE3D6; padding: 130px 0">
+<div class="w">
+<div class="st" style="display: flex; gap: 72px; align-items: flex-start">
+<div style="flex: 0.8 1 0; min-width: 0; position: sticky; top: 120px">
+<p class="lb" style="margin: 0 0 22px; color: #037735">Our export products</p>
+<h2 style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">Distinctive ingredients, <span style="font-weight: 600">rooted in place.</span></h2>
+<p style="margin: 22px 0 44px; font-size: 16px; color: #5A4E45; max-width: 400px">Explore five Cambodian product categories sourced through established producer communities. Contact our team for product-specific documentation, specifications and sample availability.</p>
+<div role="tablist" aria-label="Products" style="display: flex; flex-direction: column; border-top: 1px solid #C9BEAD">
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="5">
+<button type="button" role="tab" aria-selected="{{ p.sel }}" class="tb" onClick="{{ p.pick }}" style="all: unset; cursor: pointer; display: flex; align-items: baseline; gap: 18px; padding: 20px 0; border-bottom: 1px solid #C9BEAD; color: {{ p.tabColor }}">
+<span style="font-size: 12px; width: 22px; font-weight: 600">{{ p.num }}</span>
+<span style="flex: 1 1 auto; font-size: 24px; letter-spacing: -0.02em; font-weight: {{ p.tabWeight }}">{{ p.name }}</span>
+<span class="kh" style="font-size: 15px">{{ p.kh }}</span>
+</button>
+</sc-for>
+</div>
+</div>
+
+<div style="flex: 1.2 1 0; min-width: 0; display: grid">
+<sc-for list="{{ products }}" as="p" hint-placeholder-count="1">
+<article aria-hidden="{{ p.hidden }}" style="grid-area: 1 / 1; opacity: {{ p.op }}; visibility: {{ p.vis }}; transition: opacity .8s ease, visibility .8s">
+<sc-if value="{{ p.hasImg }}" hint-placeholder-val="{{ true }}">
+<div style="overflow: hidden; border-radius: 4px; aspect-ratio: 5 / 4">
+<img src="{{ p.img }}" alt="{{ p.alt }}" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ p.pos }}; display: block; transform: {{ p.scale }}; transition: transform 1.8s cubic-bezier(.2,.7,.2,1)">
+</div>
+</sc-if>
+<sc-if value="{{ p.noImg }}" hint-placeholder-val="{{ false }}">
+<div style="border-radius: 4px; aspect-ratio: 5 / 4; background: #997C60; color: #FBF8F2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px">
+<span class="kh" style="font-size: 96px; line-height: 1.2">ទឹកឃ្មុំ</span><span class="lb" style="font-size: 10px; opacity: .8">Product photo to come</span>
+</div>
+</sc-if>
+<div class="pp" style="position: relative; margin: -110px 32px 0 32px; padding: 40px 40px 36px; border-radius: 4px">
+<div style="display: flex; justify-content: space-between; gap: 16px; align-items: baseline; flex-wrap: wrap">
+<span class="lb" style="color: #037735">{{ p.name }}</span>
+<span class="kh" style="font-size: 16px; color: #997C60">{{ p.kh }}</span>
+</div>
+<h3 style="margin: 14px 0 0; font-size: 32px; line-height: 1.12; font-weight: 300; letter-spacing: -0.03em">{{ p.title }}</h3>
+<p style="margin: 14px 0 0; font-size: 15px; color: #5A4E45">{{ p.lead }}</p>
+<sc-if value="{{ p.hasFacts }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; gap: 10px 32px; margin-top: 22px; padding-top: 16px; border-top: 1px solid #C9BEAD">
+<sc-for list="{{ p.facts }}" as="fa" hint-placeholder-count="2"><div style="font-size: 13px"><span class="lb" style="font-size: 10px; color: #6B5F55; margin-right: 10px">{{ fa.k }}</span>{{ fa.v }}</div></sc-for>
+</div>
+</sc-if>
+<sc-if value="{{ p.hasBadges }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 22px">
+<sc-for list="{{ p.badges }}" as="bd" hint-placeholder-count="6"><img src="{{ bd.src }}" alt="{{ bd.alt }}" style="height: {{ bd.h }}; width: auto"></sc-for>
+</div>
+</sc-if>
+<a href="#contact" class="ul" style="display: inline-block; margin-top: 24px; font-size: 14px; font-weight: 600; color: #035C29">{{ p.cta }} →</a>
+</div>
+</article>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- KAMPOT TRIO -->
+<section style="background: #2E2623; color: #fff; padding: 130px 0; overflow: hidden">
+<div class="w">
+<div class="st" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 80px">
+<div><p class="lb rv" style="margin: 0 0 22px; color: #FBEB2A">Khmer Organic Pepper Tasting Notes</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">Kampot pepper has a heritage <span style="font-weight: 600">as rich as its flavor.</span></h2></div>
+<p class="rv" style="margin: 0; max-width: 400px; font-size: 16px; color: rgba(255,255,255,.72)">This special pepper is grown in Kampot province, Cambodia and has been certified as Protected Geographical Indication since 2010.</p>
+</div>
+<div class="g1" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; text-align: center">
+<sc-for list="{{ trio }}" as="t2" hint-placeholder-count="3">
+<div class="rv">
+<div class="ring" style="width: min(300px, 100%); aspect-ratio: 1 / 1; margin: 0 auto; border-radius: 50%; overflow: hidden; outline: 1px solid rgba(255,255,255,.25); outline-offset: 10px"><img src="{{ t2.img }}" alt="{{ t2.alt }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<h3 style="margin: 40px 0 8px; font-size: 26px; font-weight: 300; letter-spacing: -0.02em">{{ t2.name }}</h3>
+<p style="margin: 0 auto; max-width: 240px; font-size: 15px; color: rgba(255,255,255,.7)">{{ t2.note }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- VALUE CHAIN -->
+<section id="quality" class="pp" style="padding: 140px 0 150px">
+<div class="w">
+<div style="margin-bottom: 72px">
+<p class="lb rv" style="margin: 0 0 22px; color: #037735">Quality + Traceability · Our value chain</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">From origin <span style="font-weight: 600">to buyer.</span></h2>
+</div>
+<div class="g2" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; align-items: start">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+<div class="rv off" style="margin-top: {{ s.offset }}">
+<div class="zm" style="aspect-ratio: 3 / 4; border-radius: 4px"><img src="{{ s.img }}" alt="{{ s.alt }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; gap: 14px; align-items: baseline; margin-top: 22px"><span style="font-size: 13px; font-weight: 600; color: #037735">{{ s.num }}</span><h3 style="margin: 0; font-size: 21px; font-weight: 500; letter-spacing: -0.01em">{{ s.title }}</h3></div>
+<p style="margin: 8px 0 0 30px; font-size: 14px; color: #5A4E45">{{ s.text }}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- QUALITY -->
+<section id="guarantee" style="background: #EAE3D6; padding: 140px 0">
+<div class="w st" style="display: flex; gap: 80px; align-items: flex-start">
+<div style="flex: 1 1 0; min-width: 0">
+<p class="lb rv" style="margin: 0 0 22px; color: #037735">Our guarantee</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">Quality you can taste, <span style="font-weight: 600">standards you can trust.</span></h2>
+<div class="rv" style="margin-top: 48px; background: #035C29; color: #fff; border-radius: 4px; padding: 32px 32px 28px">
+<p style="margin: 0 0 6px; font-size: 22px; font-weight: 600">Our Certifications</p><p class="lb" style="margin: 0 0 22px; color: #FBEB2A; font-size: 10px">Current</p>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 18px; align-items: center; justify-items: center">
+<img src="../assets/certifications/on-dark/eu-organic.png" alt="EU organic, KH-BIO-149 Cambodia" style="height: 52px; width: auto">
+<img src="../assets/certifications/on-dark/usda-organic.png" alt="USDA Organic" style="height: 58px; width: auto">
+<img src="../assets/certifications/on-dark/canada-organic.png" alt="Canada Organic" style="height: 58px; width: auto">
+<img src="../assets/certifications/on-dark/gmp.png" alt="GMP, Good Manufacturing Practice Certification" style="height: 58px; width: auto">
+<img src="../assets/certifications/on-dark/control-union.png" alt="Control Union Certified" style="height: 58px; width: auto">
+<img src="../assets/certifications/on-dark/haccp.png" alt="HACCP, Hazard Analysis Critical Control Point" style="height: 56px; width: auto">
+<img src="../assets/certifications/on-dark/jas.png" alt="JAS organic" style="height: 42px; width: auto; grid-column: span 2">
+</div>
+<p style="margin: 22px 0 0; font-size: 13px; color: rgba(255,255,255,.8)"><span class="lb" style="font-size: 10px; color: #FBEB2A">In progress</span>&nbsp;&nbsp;FSCC22000 and ISO22000</p>
+</div>
+</div>
+<div style="flex: 1 1 0; min-width: 0">
+<p class="lb rv" style="margin: 0 0 22px; color: #037735">What does organic mean?</p>
+<div style="border-top: 1px solid #2E2623">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
+<details open="{{ f.open }}" style="border-bottom: 1px solid #C9BEAD">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 0; font-size: 20px; letter-spacing: -0.01em">{{ f.q }}<span class="pl" aria-hidden="true" style="flex: none; width: 36px; height: 36px; border: 1px solid #C9BEAD; border-radius: 50%; display: grid; place-items: center; font-size: 20px; font-weight: 300; color: #035C29">+</span></summary>
+<p style="margin: -6px 0 26px; max-width: 520px; font-size: 15px; color: #5A4E45">{{ f.a }}</p>
+</details>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- FULL BLEED STATEMENT -->
+<section style="position: relative; height: 760px; overflow: hidden; color: #fff; background: #035C29">
+<img class="px" src="../assets/photos/farmer-cauliflower.jpg" alt="A smiling farmer holding a freshly harvested cauliflower" style="position: absolute; left: 0; top: -8%; width: 100%; height: 116%; object-fit: cover; object-position: center 30%">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(0deg, rgba(2,40,20,.86) 0%, rgba(2,40,20,.25) 55%, rgba(2,40,20,0) 100%)"></div>
+<div class="w" style="position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 80px">
+<p class="lb rv" style="margin: 0 0 22px; color: #FBEB2A">Proudly Cambodian.</p>
+<p class="rv" style="margin: 0; max-width: 900px; font-size: clamp(32px, 4.2vw, 60px); line-height: 1.08; font-weight: 300; letter-spacing: -0.035em">We work with <span style="font-weight: 600">1000+ farmers and artisans</span> to bring you organic produce and fine foods.</p>
+</div>
+</section>
+
+<!-- COMPANY -->
+<section id="company" class="pp" style="padding: 150px 0 130px">
+<div class="w">
+<p class="lb rv" style="margin: 0 0 36px; color: #037735">Company · About us</p>
+<p class="rv" style="margin: 0; max-width: 1120px; font-size: clamp(30px, 3.9vw, 56px); line-height: 1.18; font-weight: 300; letter-spacing: -0.03em">Khmer Organic Cooperative has been a pioneer in organic farming and a <span style="font-weight: 500; color: #035C29">vocal champion of local products</span> since 2014.</p>
+<div class="st" style="display: flex; gap: 72px; align-items: center; margin-top: 112px">
+<div class="rv zm" style="flex: 1 1 0; min-width: 0; aspect-ratio: 4 / 3; border-radius: 4px"><img src="../assets/photos/farmer-greenhouse-smiling.jpg" alt="A farmer smiling while tending organic greens in a shaded greenhouse" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div class="rv" style="flex: 1 1 0; min-width: 0">
+<p class="lb" style="margin: 0 0 22px; color: #037735">Our philosophy</p>
+<p style="margin: 0; font-size: clamp(22px, 2.2vw, 32px); line-height: 1.25; font-weight: 300; letter-spacing: -0.02em">We started Khmer Organic Cooperative in 2014 with a dedicated team of agronomists and experts to support local farmers and build <span style="font-weight: 600">healthy, equitable, sustainable and resilient food systems in Cambodia.</span></p>
+<p style="margin: 24px 0 0; font-size: 16px; color: #5A4E45; max-width: 500px">We are proud to showcase Cambodia's rich agricultural and culinary heritage, and look forward to sharing them with you.</p>
+</div>
+</div>
+<p class="lb rv" style="margin: 104px 0 0; color: #2E2623">Our core values drive everything we do.</p>
+<div class="g1" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px; margin-top: 28px">
+<div class="rv" style="border-top: 1px solid #2E2623; padding-top: 20px"><div class="lb" style="color: #037735">Our vision</div><p style="margin: 14px 0 0; font-size: 22px; line-height: 1.35; font-weight: 300; letter-spacing: -0.015em">Khmer Organic offers healthy food and quality of life for everyone</p></div>
+<div class="rv" style="border-top: 1px solid #2E2623; padding-top: 20px"><div class="lb" style="color: #037735">Our mission</div><p style="margin: 14px 0 0; font-size: 15px; color: #5A4E45">To promote organic farming and to supply quality organic produce to all consumers in Cambodia and beyond. To have our clients value the benefits of organic agriculture for their health, the environment and a social-economic development in Cambodia.</p></div>
+<div class="rv" style="border-top: 1px solid #2E2623; padding-top: 20px"><div class="lb" style="color: #037735">Our values</div>
+<ul style="list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px">
+<li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Integrity</li><li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Quality</li><li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Innovation</li><li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Commitment</li><li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Wellbeing</li><li style="font-size: 14px; padding: 7px 14px; border: 1px solid #C9BEAD; border-radius: 999px">Social responsibility</li>
+</ul></div>
+</div>
+</div>
+</section>
+
+<!-- COMPANY: STORY -->
+<section id="story" style="background: #035C29; color: #fff; padding: 140px 0 130px">
+<div class="w">
+<div style="margin-bottom: 72px">
+<p class="lb rv" style="margin: 0 0 22px; color: #FBEB2A">Company · The Khmer Organic Cooperative story</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">10+ years of <span style="font-weight: 600">organic agriculture.</span></h2>
+</div>
+<div style="position: relative">
+<div class="gl" aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 7px; height: 1px; background: rgba(255,255,255,.35)"></div>
+<ol class="g2" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px">
+<sc-for list="{{ timeline }}" as="e" hint-placeholder-count="4">
+<li class="rv" style="position: relative; padding-top: 40px">
+<span aria-hidden="true" style="position: absolute; top: 0; left: 0; width: 15px; height: 15px; border-radius: 50%; background: #FBEB2A; box-shadow: 0 0 0 6px #035C29"></span>
+<div style="font-size: 30px; font-weight: 300; letter-spacing: -0.03em">{{ e.year }}</div>
+<p style="margin: 10px 0 0; font-size: 14px; color: rgba(255,255,255,.78)">{{ e.text }}</p>
+</li>
+</sc-for>
+</ol>
+</div>
+<div style="margin-top: 110px">
+<p class="rv" style="margin: 0 0 36px; font-size: 26px; font-weight: 600">Our Awards</p>
+<div class="g1" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<sc-for list="{{ awards }}" as="w" hint-placeholder-count="3">
+<div class="rv lift" style="position: relative; width: min(300px, 100%); aspect-ratio: 600 / 568; justify-self: center">
+<img src="../assets/awards/laurel.png" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain">
+<div style="position: absolute; left: 22%; right: 22%; top: 24%; bottom: 16%; display: flex; flex-direction: column; align-items: center; text-align: center; font-family: Georgia, 'Times New Roman', serif">
+<div style="font-size: 36px; line-height: 1; color: #E2BD5A">{{ w.year }}</div>
+<div style="margin-top: 10px; font-size: 13px; line-height: 1.35; color: #fff">{{ w.title }}</div>
+</div>
+</div>
+</sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TRUSTED -->
+<section style="background: #EAE3D6; padding: 110px 0">
+<div class="w">
+<div class="st" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 48px">
+<h2 class="rv" style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.05; font-weight: 300; letter-spacing: -0.035em">We are their <span style="font-weight: 600">trusted partner</span></h2>
+<p class="rv" style="margin: 0; max-width: 380px; font-size: 16px; color: #5A4E45">We currently supply to 100+ Major supermarkets, shops, and other retailers across Cambodia.</p>
+</div>
+<div class="g2 rv" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px">
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/lucky-supermarket.png" alt="Lucky Supermarket" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/chip-mong-retail.png" alt="Chip Mong Retail" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/makro.png" alt="Makro" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/novotel.png" alt="Novotel Hotels &amp; Resorts" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/super-duper.png" alt="Super Duper" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/bgroceries.png" alt="B'Groceries Hyperstore" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/youpinmall.png" alt="YouPinMall Supermarche" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/baytong-supermarket.png" alt="Baytong Supermarket" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/tela.png" alt="TELA" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/phteah-baytong.png" alt="Phteah Baytong" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/delivery-hero.png" alt="Delivery Hero" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+<div class="lift" style="background: #FBF8F2; border-radius: 4px; height: 120px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box"><img src="../assets/partners/partner-seal-unidentified.png" alt="Partner seal" style="max-width: 100%; max-height: 72px; width: auto; height: auto; object-fit: contain"></div>
+</div>
+</div>
+</section>
+
+<!-- NEWS -->
+<section id="news" class="pp" style="padding: 140px 0">
+<div class="w">
+<div class="st" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; margin-bottom: 64px">
+<div><p class="lb rv" style="margin: 0 0 22px; color: #037735">News</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(36px, 4.2vw, 60px); line-height: 1.02; font-weight: 300; letter-spacing: -0.04em">Meet <span style="font-weight: 600">us.</span></h2></div>
+<a href="#news" class="ul rv" style="font-size: 15px; font-weight: 600; color: #035C29">All news →</a>
+</div>
+<div class="st" style="display: flex; gap: 32px; align-items: stretch">
+<article class="rv" style="flex: 1.3 1 0; min-width: 0">
+<a href="#news" style="display: block; color: inherit; text-decoration: none">
+<div class="zm" style="aspect-ratio: 16 / 11; border-radius: 4px"><img src="../assets/photos/news-sial.jpg" alt="Visitors tasting Khmer Organic products at the SIAL Paris stand" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+<div style="display: flex; gap: 14px; align-items: center; margin-top: 24px; font-size: 12px"><span class="lb" style="font-size: 10px; color: #035C29; background: #F4F0E8; padding: 6px 10px; border-radius: 999px">Trade fair</span><span style="color: #6B5F55">SIAL 2024/ upcoming 2026 · Paris, France</span></div>
+<h3 style="margin: 14px 0 0; font-size: 32px; line-height: 1.12; font-weight: 300; letter-spacing: -0.025em">Khmer Organic Cooperative at <span style="font-weight: 600">SIAL Paris</span></h3>
+<p style="margin: 12px 0 0; font-size: 15px; color: #8A7E71; max-width: 560px">[News story from the Khmer Organic team: what you presented at SIAL, who you met, and key photos.]</p>
+<span class="ul" style="display: inline-block; margin-top: 18px; font-size: 14px; font-weight: 600; color: #035C29">Read the story →</span>
+</a>
+</article>
+<div style="flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<article class="rv" style="display: flex; gap: 22px; align-items: flex-start; padding-bottom: 32px; border-bottom: 1px solid #C9BEAD">
+<a href="#news" class="zm" style="flex: 0 0 42%; aspect-ratio: 4 / 3; border-radius: 4px; display: block"><img src="../assets/photos/news-anuga.jpg" alt="A Khmer Organic representative at the ANUGA stand" style="width: 100%; height: 100%; object-fit: cover; object-position: center 25%; display: block"></a>
+<div><div style="font-size: 12px; color: #6B5F55">ANUGA 2025 · Cologne, Germany</div><h3 style="margin: 8px 0 0; font-size: 21px; line-height: 1.2; font-weight: 500; letter-spacing: -0.01em"><a href="#news" class="ul" style="color: #2E2623">Khmer Organic Cooperative at ANUGA</a></h3><p style="margin: 8px 0 0; font-size: 14px; color: #8A7E71">[Short news text from the team]</p></div>
+</article>
+<article class="rv" style="display: flex; gap: 22px; align-items: flex-start">
+<a href="#news" class="zm" style="flex: 0 0 42%; aspect-ratio: 4 / 3; border-radius: 4px; display: block"><img src="../assets/photos/news-biofach.jpg" alt="The Khmer Organic team at the BIOFACH booth" style="width: 100%; height: 100%; object-fit: cover; display: block"></a>
+<div><div style="font-size: 12px; color: #6B5F55">BIOFACH 2024 · Berlin, Germany</div><h3 style="margin: 8px 0 0; font-size: 21px; line-height: 1.2; font-weight: 500; letter-spacing: -0.01em"><a href="#news" class="ul" style="color: #2E2623">Khmer Organic Cooperative at BIOFACH</a></h3><p style="margin: 8px 0 0; font-size: 14px; color: #8A7E71">[Short news text from the team]</p></div>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="contact" style="background: #EAE3D6; padding: 140px 0">
+<div class="w st" style="display: flex; gap: 88px; align-items: flex-start">
+<div style="flex: 0.85 1 0; min-width: 0">
+<p class="lb" style="margin: 0 0 22px; color: #037735">B2B enquiry</p>
+<h2 style="margin: 0; font-size: clamp(36px, 4.2vw, 56px); line-height: 1.04; font-weight: 300; letter-spacing: -0.04em">Let's discuss your <span style="font-weight: 600">sourcing requirements</span></h2>
+<p style="margin: 24px 0 0; font-size: 17px; color: #5A4E45; max-width: 420px">Request product specifications, samples or pricing from our export team.</p>
+<div class="zm" style="margin-top: 48px; aspect-ratio: 4 / 5; border-radius: 4px"><img src="../assets/photos/cashew-apples-on-tree.jpg" alt="Ripe red cashew apples on the tree" style="width: 100%; height: 100%; object-fit: cover; display: block"></div>
+</div>
+<form style="flex: 1.15 1 0; min-width: 0; background: #FBF8F2; border-radius: 4px; padding: clamp(28px, 4vw, 56px); box-sizing: border-box">
+<fieldset style="border: 0; padding: 0; margin: 0 0 40px">
+<legend class="lb" style="padding: 0; margin-bottom: 18px; color: #2E2623">Product of interest</legend>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ chips }}" as="c" hint-placeholder-count="6">
+<button type="button" aria-pressed="{{ c.on }}" onClick="{{ c.toggle }}" style="font: inherit; font-size: 14px; cursor: pointer; padding: 11px 18px; border-radius: 999px; border: 1px solid {{ c.border }}; background: {{ c.bg }}; color: {{ c.fg }}; transition: all .35s ease">{{ c.label }}</button>
+</sc-for>
+</div>
+</fieldset>
+<div class="g1" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 28px">
+<div class="fl"><input id="f1" type="text" placeholder=" " autocomplete="given-name"><label for="f1">First name</label></div>
+<div class="fl"><input id="f1b" type="text" placeholder=" " autocomplete="family-name"><label for="f1b">Last name</label></div>
+<div class="fl"><input id="f2" type="text" placeholder=" " autocomplete="organization"><label for="f2">Company</label></div>
+<div class="fl"><input id="f4" type="text" placeholder=" " autocomplete="country-name"><label for="f4">Country</label></div>
+<div class="fl" style="grid-column: 1 / -1"><input id="f3" type="email" placeholder=" " autocomplete="email"><label for="f3">Work email</label></div>
+<div class="fl"><input id="f8" type="text" placeholder=" "><label for="f8">Required format</label></div>
+<div class="fl"><input id="f5" type="text" placeholder=" "><label for="f5">Estimated quantity</label></div>
+<div class="fl"><input id="f6" type="text" placeholder=" "><label for="f6">Target delivery date</label></div>
+<div class="fl"><input id="f9" type="text" placeholder=" "><label for="f9">Packaging requirements</label></div>
+<div class="fl" style="grid-column: 1 / -1"><textarea id="f7" placeholder=" "></textarea><label for="f7">Message</label></div>
+</div>
+<button type="button" class="lift" style="margin-top: 40px; display: inline-flex; align-items: center; gap: 14px; background: #035C29; color: #fff; border: 0; padding: 18px 30px; border-radius: 999px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer">Request specifications, samples or pricing <span aria-hidden="true">→</span></button>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #035C29; color: #fff; padding: 96px 0 0; overflow: hidden">
+<div class="w">
+<div class="g1" style="display: grid; grid-template-columns: 1.25fr .8fr 1.25fr 1fr; gap: 48px; font-size: 15px">
+<div>
+<img src="../assets/logos/koc-logo-white.png" alt="Khmer Organic Cooperative" style="height: 48px; width: auto; display: block">
+<p style="margin: 28px 0 0; font-size: 22px; line-height: 1.3; font-weight: 300; letter-spacing: -0.02em; max-width: 320px">Unique products from Cambodia to the world.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div class="lb" style="color: #FBEB2A; font-size: 10px">Explore</div><a href="#top" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">Home</a><a href="#collection" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">Products</a><a href="#quality" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">Quality + Traceability</a><a href="#company" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">Company</a><a href="#news" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">News</a><a href="#contact" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">Contact</a></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div class="lb" style="color: #FBEB2A; font-size: 10px">Contact details</div><a href="mailto:export@khmer-organic.com" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">export@khmer-organic.com</a><a href="mailto:sales@khmer-organic.com" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">sales@khmer-organic.com</a><a href="mailto:info@khmer-organic.com" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start">info@khmer-organic.com</a><span style="color: rgba(255,255,255,.85)">(+855) 12 599 754</span><span style="color: rgba(255,255,255,.85); line-height: 1.5">No. 206, Str. 63, Sangkat BKK1<br>Chamkamon Phnom Penh, Cambodia 12110</span></div>
+<div style="display: flex; flex-direction: column; gap: 12px"><div class="lb" style="color: #FBEB2A; font-size: 10px">Follow</div><a href="https://www.facebook.com/" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start; display: inline-flex; align-items: center; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEB2A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M13.5 21v-7h2.5l.4-3h-2.9V9.3c0-.9.3-1.5 1.5-1.5h1.5V5.2A20 20 0 0014.3 5c-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7"></path></svg><span>Khmer Organic Cooperative</span></a><a href="https://www.linkedin.com/" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start; display: inline-flex; align-items: center; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEB2A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="4"></rect><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7"></path></svg><span>Khmer Organic Cooperative</span></a><a href="https://www.instagram.com/khmer.organic" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start; display: inline-flex; align-items: center; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEB2A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5v.01"></path></svg><span>@khmer.organic</span></a><a href="https://www.khmer-organic.com" class="ul" style="color: rgba(255,255,255,.85); align-self: flex-start; display: inline-flex; align-items: center; gap: 10px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FBEB2A" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: none"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"></path></svg><span>www.khmer-organic.com</span></a></div>
+</div>
+<div style="display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-top: 80px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.14); font-size: 13px; color: rgba(255,255,255,.6)">
+<span>© 2026 Khmer Organic Cooperative Co., Ltd</span><span>Phnom Penh, Cambodia</span>
+</div>
+</div>
+<div aria-hidden="true" style="font-size: 17.5vw; line-height: .78; font-weight: 600; letter-spacing: -0.06em; color: #037735; white-space: nowrap; text-align: center; margin-top: 40px; transform: translateY(12%)">khmer organic</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":14600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const a = st.active ?? 0;
+    const picks = st.picks || {};
+    const lang = st.lang || 'en';
+    const B = ''; // images now referenced by relative path
+    const HV = "'Helvetica Neue', Helvetica, Arial, sans-serif";
+    const KH = "'Kantumruy Pro', 'Noto Sans Khmer', 'Khmer Sangam MN', sans-serif";
+    const T = {
+      en: {
+        font: HV, navHome: 'Home', navProducts: 'Products', navQuality: 'Quality + Traceability', navCompany: 'Company', navNews: 'News', navContact: 'Contact', navEnquiry: 'Send an Enquiry',
+        heroLabel: 'Cambodia · Agricultural Ingredients · B2B Export',
+        h1a: 'Traceable ', h1b: 'Cambodian', h1c: ' ingredients for global buyers',
+        h1Size: 'clamp(48px, 6.4vw, 96px)', h1Lh: '.98', h1Ls: '-0.045em',
+        heroText: 'Khmer Organic Cooperative supplies quality Cambodian pepper, cashews, palm sugar, chili and honey sourced through local farmer communities.',
+        ctaPrimary: 'Request Product Information', ctaSecondary: 'Explore products'
+      },
+      kh: {
+        font: KH, navHome: 'ទំព័រដើម', navProducts: 'ផលិតផល', navQuality: 'គុណភាព និងការតាមដាន', navCompany: 'ក្រុមហ៊ុន', navNews: 'ព័ត៌មាន', navContact: 'ទំនាក់ទំនង', navEnquiry: 'ផ្ញើសំណួរ',
+        heroLabel: 'កម្ពុជា · គ្រឿងផ្សំកសិកម្ម · នាំចេញ B2B',
+        h1a: 'គ្រឿងផ្សំ', h1b: 'កម្ពុជា', h1c: ' ដែលអាចតាមដានប្រភពបាន សម្រាប់អ្នកទិញទូទាំងពិភពលោក',
+        h1Size: 'clamp(36px, 4.4vw, 64px)', h1Lh: '1.4', h1Ls: '0',
+        heroText: 'សហករណ៍ខ្មែរអ័រហ្គានិក ផ្គត់ផ្គង់ម្រេច គ្រាប់ស្វាយចន្ទី ស្ករត្នោត ម្ទេស និងទឹកឃ្មុំកម្ពុជាប្រកបដោយគុណភាព ដែលប្រមូលពីសហគមន៍កសិករក្នុងស្រុក។',
+        ctaPrimary: 'ស្នើសុំព័ត៌មានផលិតផល', ctaSecondary: 'មើលផលិតផល'
+      }
+    };
+    const t = { ...T[lang],
+      enOn: lang === 'en' ? 'true' : 'false', khOn: lang === 'kh' ? 'true' : 'false',
+      enBg: lang === 'en' ? '#FBEB2A' : 'transparent', enFg: lang === 'en' ? '#035C29' : '#fff',
+      khBg: lang === 'kh' ? '#FBEB2A' : 'transparent', khFg: lang === 'kh' ? '#035C29' : '#fff' };
+    const P = [
+      { name: 'Pepper', badges: [{ src: '../assets/badges/on-light/eu-organic.png', alt: 'EU organic, KH-BIO-149 Cambodia', h: '38px' }, { src: '../assets/badges/on-light/usda-organic.png', alt: 'USDA Organic', h: '42px' }, { src: '../assets/badges/on-light/jas.png', alt: 'JAS organic', h: '30px' }, { src: '../assets/badges/on-light/cambodia-pgi-seal.png', alt: 'Protected Geographical Indication, Cambodia', h: '42px' }, { src: '../assets/badges/on-light/kampot-pepper-gi.png', alt: 'Kampot Pepper', h: '42px' }, { src: '../assets/badges/on-light/quality-product-of-cambodia-100.png', alt: 'Quality Product of Cambodia 100%', h: '42px' }, { src: '../assets/badges/on-light/haccp.png', alt: 'HACCP', h: '42px' }, { src: '../assets/badges/on-light/gmp.png', alt: 'GMP', h: '42px' }], kh: 'ម្រេច', cta: 'Request Pepper Information', img: '../assets/photos/pepper-hand-picking.jpg', pos: 'center', alt: 'Hand picking Kampot pepper berries from the vine',
+        title: 'Pride of Kampot. Pepper of Cambodia.',
+        lead: 'Kampot pepper is a beloved spice with a rich heritage and a unique flavor. This special pepper is grown in Kampot province, Cambodia and has been certified as Protected Geographical Indication since 2010. We also offer high-quality Cambodian pepper sourced from Pursat, Mondulkiri and Tbong Khmum provinces.',
+        facts: [ { k: 'Harvesting season', v: 'January-May, supply all year round.' }, { k: 'Growing Region', v: 'Kampot · Pursat, Mondulkiri and Tbong Khmum provinces' } ] },
+      { name: 'Cashews', badges: [{ src: '../assets/badges/on-light/eu-organic.png', alt: 'EU organic, KH-BIO-149 Cambodia', h: '38px' }, { src: '../assets/badges/on-light/usda-organic.png', alt: 'USDA Organic', h: '42px' }, { src: '../assets/badges/on-light/jas.png', alt: 'JAS organic', h: '30px' }, { src: '../assets/badges/on-light/quality-product-of-cambodia-100.png', alt: 'Quality Product of Cambodia 100%', h: '42px' }, { src: '../assets/badges/on-light/haccp.png', alt: 'HACCP', h: '42px' }, { src: '../assets/badges/on-light/gmp.png', alt: 'GMP', h: '42px' }], kh: 'គ្រាប់ស្វាយចន្ទី', cta: 'Request Cashew Information', img: '../assets/photos/cashew-kernels.jpg', pos: 'center', alt: 'Whole white cashew kernels',
+        title: 'Ethical snacking. Exceptional taste.',
+        lead: 'We take pride in offering Cambodian cashew nuts that are renowned globally for their exceptional size, rich nutrients, unique white color, and delightful creamy flavor. Our cashew kernels, notably the M23 variety, meet the recognized standards set by the Association of Food Industries (USA).',
+        facts: [ { k: 'Harvesting season', v: 'January-May, supply all year round.' }, { k: 'Growing Region', v: 'Kampong Thom' } ] },
+      { name: 'Palm Sugar', badges: [{ src: '../assets/badges/on-light/eu-organic.png', alt: 'EU organic, KH-BIO-149 Cambodia', h: '38px' }, { src: '../assets/badges/on-light/usda-organic.png', alt: 'USDA Organic', h: '42px' }, { src: '../assets/badges/on-light/haccp.png', alt: 'HACCP', h: '42px' }, { src: '../assets/badges/on-light/gmp.png', alt: 'GMP', h: '42px' }, { src: '../assets/badges/on-light/quality-product-of-cambodia-100.png', alt: 'Quality Product of Cambodia 100%', h: '42px' }, { src: '../assets/badges/on-light/kampong-speu-palm-sugar-gi.png', alt: 'Kampong Speu Palm Sugar', h: '42px' }, { src: '../assets/badges/on-light/cambodia-pgi-seal.png', alt: 'Protected Geographical Indication, Cambodia', h: '42px' }], kh: 'ស្ករត្នោត', cta: 'Request Palm Sugar Information', img: '../assets/photos/palm-sugar-tapper.jpg', pos: 'center 30%', alt: 'A palm sugar farmer climbing a sugar palm on a bamboo ladder',
+        title: 'Honoring Cambodia’s sweet heritage.',
+        lead: 'Kampong Speu province is a premium location for palm sugar production, and its palm sugar has been registered as a Protected Geographical Indication (PGI) product since 2010. Cambodian palm sugar is unprocessed, full of essential vitamins and minerals, and has a low Glycemic Index, making it a healthy natural sweetener.',
+        facts: [ { k: 'Harvesting season', v: 'December-May, supply all year round' }, { k: 'Growing Region', v: 'Kampong Speu province, Cambodia' } ] },
+      { name: 'Chili', badges: [{ src: '../assets/badges/on-light/eu-organic.png', alt: 'EU organic, KH-BIO-149 Cambodia', h: '38px' }, { src: '../assets/badges/on-light/usda-organic.png', alt: 'USDA Organic', h: '42px' }, { src: '../assets/badges/on-light/jas.png', alt: 'JAS organic', h: '30px' }, { src: '../assets/badges/on-light/quality-product-of-cambodia-100.png', alt: 'Quality Product of Cambodia 100%', h: '42px' }, { src: '../assets/badges/on-light/haccp.png', alt: 'HACCP', h: '42px' }, { src: '../assets/badges/on-light/gmp.png', alt: 'GMP', h: '42px' }], kh: 'ម្ទេស', cta: 'Request Chili Information', img: '../assets/photos/chili-dried.jpg', pos: 'center', alt: 'Sun-dried red Cambodian chilies',
+        title: 'Trusted by chefs and home cooks alike.',
+        lead: 'Cambodian chili packs a robust, smoky heat, laced with fruity undertones and a subtle earthiness. We supply organic fresh chili, dried chili and chili powder. We source these from Cambodian farmers who meticulously cultivate and hand-harvest each chili to ensure quality.',
+        facts: [ { k: 'Harvesting Season', v: 'Nov-Mar and Jul-Sep, supply year-round' }, { k: 'Harvesting Region', v: 'Kampong Chhnang Province, Cambodia' } ] },
+      { name: 'Honey', badges: [], kh: 'ទឹកឃ្មុំ', cta: 'Request Honey Information', img: '', pos: 'center', alt: '',
+        title: 'Mondulkiri Wild Forest Honey',
+        lead: 'Wild forest honey harvested by Indigenous Phnong communities in Mondulkiri. Produced by Apis dorsata bees and minimally processed to preserve its natural qualities.',
+        facts: [] }
+    ];
+    const products = P.map((p, i) => ({
+      ...p,
+      num: '0' + (i + 1),
+      sel: i === a ? 'true' : 'false',
+      hasImg: !!p.img, noImg: !p.img, hasBadges: p.badges.length > 0, hasFacts: p.facts.length > 0,
+      hidden: i === a ? 'false' : 'true',
+      tabColor: i === a ? '#035C29' : '#8A7E71',
+      tabWeight: i === a ? 500 : 300,
+      op: i === a ? 1 : 0,
+      vis: i === a ? 'visible' : 'hidden',
+      scale: i === a ? 'scale(1)' : 'scale(1.06)',
+      pick: () => this.setState({ active: i })
+    }));
+    const marqueeBase = ['Kampot', 'Kampong Thom', 'Kampong Speu', 'Kampong Chhnang', 'Mondulkiri', 'Pursat', 'Tbong Khmum'];
+    const marquee = marqueeBase.concat(marqueeBase).map((name) => ({ name }));
+    const trio = [
+      { name: 'White Pepper', note: 'Delicate, floral, citrusy, with a mild heat.', img: '../assets/photos/pepper-white-peppercorns.jpg', alt: 'White Kampot peppercorns' },
+      { name: 'Black Pepper', note: 'Robust, pungent, spicy, woody, touch of sweetness.', img: '../assets/photos/pepper-black-peppercorns.jpg', alt: 'Black Kampot peppercorns' },
+      { name: 'Red Pepper', note: 'Vibrant, fruity, moderately spicy, tangy sweetness.', img: '../assets/photos/pepper-red-peppercorns.jpg', alt: 'Red Kampot peppercorns' }
+    ];
+    const steps = [
+      { num: '01', title: 'Sourcing', text: 'We carefully source locally-grown ingredients from farming communities across Cambodia.', img: '../assets/photos/farmers-greenhouse.jpg', alt: 'Farmers tending organic greens', offset: '0px' },
+      { num: '02', title: 'Processing', text: 'We add value to premium raw ingredients from sustainable farmer communities, through high-quality food processing.', img: '../assets/photos/product-jars-row.jpg', alt: 'A row of Khmer Organic jars with cashews, chili and other processed products', offset: '72px' },
+      { num: '03', title: 'Certification & Packaging', text: 'Products are prepared, packaged and labelled to organic and food safety standards. Organic-certified processing facility based in Phnom Penh.', img: '../assets/photos/palm-sugar-jars.jpg', alt: 'Jars of palm sugar beside a bowl of palm sugar', offset: '0px' },
+      { num: '04', title: 'Distribution', text: 'Our products are available in our shops, local supermarkets and online, and are ready for export markets.', img: '../assets/photos/chili-farmer-basket.jpg', alt: 'A farmer holding a basket of fresh red chilies', offset: '72px' }
+    ];
+    const faqs = [
+      { q: 'What does organic mean?', a: 'An organic standard sets rules for how produce is grown, handled and labelled. A certification body checks that these rules are followed.', open: true },
+      { q: 'What it covers.', a: 'Khmer Organic has held EU Organic and USDA Organic certification for its farms since 2017. Certificate is updated yearly. The current certificate lists the farms and products it covers.', open: false },
+      { q: 'How we grow.', a: 'We train and support farmers to follow organic rules. They can only use inputs allowed by the standard. Clear QA procedures are in place.', open: false },
+      { q: 'How we check.', a: 'Farmers record what they plant, use and harvest. The certification body inspects farms, reviews records and can request lab tests.', open: false },
+      { q: 'How we handle and trace it.', a: 'At our packing house, we keep organic produce separate and use batch labels and records to trace it back to the farm.', open: false },
+      { q: 'What this means for our clients.', a: 'You can check where your produce came from, which organic standard it follows and whether the product is covered by the certificate.', open: false }
+    ];
+    const timeline = [
+      { year: '2014', text: 'Starting with two farms and one shop, we quickly grew into a leader in the organic movement.' },
+      { year: '2017', text: 'We earned EU and USDA certifications and launched our contract farming system to support smallholder farmers.' },
+      { year: '2018', text: 'We scaled production, expanded our offerings, and entered the wholesale market.' },
+      { year: 'Today', text: 'We continue to increase organic food access, scale production, and export premium Cambodian products globally.' }
+    ];
+    const awards = [
+      { year: '2019', title: 'The ASEAN Rural Development & Poverty Eradication Leadership Award' },
+      { year: '2021', title: 'The CSR Excellence Award from The American Chamber of Commerce in Cambodia' },
+      { year: '2021', title: 'The CSR Sustainable Production Award from The European Chamber of Commerce in Cambodia' }
+    ];
+    const chips = ['Pepper', 'Cashews', 'Palm Sugar', 'Chili', 'Honey'].map((label) => {
+      const on = !!picks[label];
+      return {
+        label, on: on ? 'true' : 'false',
+        bg: on ? '#035C29' : 'transparent', fg: on ? '#fff' : '#2E2623', border: on ? '#035C29' : '#BDB2A3',
+        toggle: () => this.setState({ picks: { ...picks, [label]: !on } })
+      };
+    });
+    return {
+      t, products, marquee, trio, steps, faqs, timeline, awards, chips,
+      setEn: () => this.setState({ lang: 'en' }),
+      setKh: () => this.setState({ lang: 'kh' })
+    };
+  }
+}
+</script>
+</body>
+</html>

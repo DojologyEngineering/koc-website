@@ -1,0 +1,268 @@
+{
+  "meta": {
+    "title": "Khmer Organic Cooperative | Traceable Cambodian ingredients for global buyers",
+    "description": "Khmer Organic Cooperative supplies quality Cambodian pepper, cashews, palm sugar, chili and honey sourced through local farmer communities.",
+    "newsTitle": "News | Khmer Organic Cooperative",
+    "newsDescription": "News from Khmer Organic Cooperative at international trade fairs."
+  },
+  "a11y": {
+    "skipLink": "Skip to main content",
+    "homeLink": "Khmer Organic Cooperative home",
+    "logoAlt": "Khmer Organic Cooperative",
+    "mainNav": "Main",
+    "menu": "Menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "footerNav": "Footer"
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "quality": "Quality + Traceability",
+    "company": "Company",
+    "news": "News",
+    "contact": "Contact",
+    "enquiry": "Send an Enquiry",
+    "enquireShort": "Enquire"
+  },
+  "hero": {
+    "label": "Cambodia · Agricultural Ingredients · B2B Export",
+    "title": "Traceable <b>Cambodian</b> ingredients for global buyers",
+    "intro": "Khmer Organic Cooperative supplies quality Cambodian pepper, cashews, palm sugar, chili and honey sourced through local farmer communities.",
+    "ctaPrimary": "Request Product Information",
+    "ctaSecondary": "Explore products",
+    "photoAlt": "Khmer Organic pepper grinders and 100 g bags of Kampot pepper in a woven basket",
+    "seal": "ORGANIC SINCE 2014 · KHMER ORGANIC · ",
+    "stats": [
+      { "value": "1000+", "label": "Farmers and artisans" },
+      { "value": "2017", "label": "EU and USDA certifications" },
+      { "value": "10+", "label": "Years of organic agriculture" },
+      { "value": "100+", "label": "Major supermarkets, shops, and other retailers across Cambodia" }
+    ]
+  },
+  "products": {
+    "label": "Our export products",
+    "title": "Distinctive ingredients, <b>rooted in place.</b>",
+    "intro": "Explore five Cambodian product categories sourced through established producer communities. Contact our team for product-specific documentation, specifications and sample availability.",
+    "tablist": "Products",
+    "photoToCome": "Product photo to come",
+    "galleryLabel": "{name} photos",
+    "galleryPrev": "Previous photo",
+    "galleryNext": "Next photo"
+  },
+  "tasting": {
+    "label": "Khmer Organic Pepper Tasting Notes",
+    "title": "Kampot pepper has a heritage <b>as rich as its flavor.</b>",
+    "intro": "This special pepper is grown in Kampot province, Cambodia and has been certified as Protected Geographical Indication since 2010.",
+    "items": [
+      {
+        "name": "White Pepper",
+        "note": "Delicate, floral, citrusy, with a mild heat.",
+        "alt": "White Kampot peppercorns"
+      },
+      {
+        "name": "Black Pepper",
+        "note": "Robust, pungent, spicy, woody, touch of sweetness.",
+        "alt": "Black Kampot peppercorns"
+      },
+      {
+        "name": "Red Pepper",
+        "note": "Vibrant, fruity, moderately spicy, tangy sweetness.",
+        "alt": "Red Kampot peppercorns"
+      }
+    ]
+  },
+  "valueChain": {
+    "label": "Quality + Traceability · Our value chain",
+    "title": "From origin <b>to buyer.</b>",
+    "steps": [
+      {
+        "title": "Sourcing",
+        "text": "We carefully source locally-grown ingredients from farming communities across Cambodia.",
+        "alt": "A farmer harvesting pepper from the vine into a sack"
+      },
+      {
+        "title": "Processing",
+        "text": "We add value to premium raw ingredients from sustainable farmer communities, through high-quality food processing.",
+        "alt": "Hands holding dried black peppercorns over a drying tray"
+      },
+      {
+        "title": "Certification & Packaging",
+        "text": "Products are prepared, packaged and labelled to organic and food safety standards. Organic-certified processing facility based in Phnom Penh.",
+        "alt": "Gift boxes of Cambodian products, including Kampot red pepper, tied with green ribbon"
+      },
+      {
+        "title": "Distribution",
+        "text": "Our products are available in our shops, local supermarkets and online, and are ready for export markets.",
+        "alt": "A shop display of Khmer Organic Cashews jars"
+      }
+    ]
+  },
+  "guarantee": {
+    "label": "Our guarantee",
+    "title": "Quality you can taste, <b>standards you can trust.</b>",
+    "certTitle": "Our Certifications",
+    "certCurrent": "Current",
+    "inProgressLabel": "In progress",
+    "inProgress": "FSCC22000 and ISO22000",
+    "faqLabel": "What does organic mean?",
+    "faqs": [
+      {
+        "q": "What does organic mean?",
+        "a": "An organic standard sets rules for how produce is grown, handled and labelled. A certification body checks that these rules are followed."
+      },
+      {
+        "q": "What it covers.",
+        "a": "Khmer Organic has held EU Organic and USDA Organic certification for its farms since 2017. Certificate is updated yearly. The current certificate lists the farms and products it covers."
+      },
+      {
+        "q": "How we grow.",
+        "a": "We train and support farmers to follow organic rules. They can only use inputs allowed by the standard. Clear QA procedures are in place."
+      },
+      {
+        "q": "How we check.",
+        "a": "Farmers record what they plant, use and harvest. The certification body inspects farms, reviews records and can request lab tests."
+      },
+      {
+        "q": "How we handle and trace it.",
+        "a": "At our packing house, we keep organic produce separate and use batch labels and records to trace it back to the farm."
+      },
+      {
+        "q": "What this means for our clients.",
+        "a": "You can check where your produce came from, which organic standard it follows and whether the product is covered by the certificate."
+      }
+    ]
+  },
+  "statement": {
+    "label": "Proudly Cambodian.",
+    "text": "We work with <b>1000+ farmers and artisans</b> to bring you organic produce and fine foods.",
+    "photoAlt": "A smiling farmer holding a freshly harvested cauliflower"
+  },
+  "company": {
+    "label": "Company · About us",
+    "statement": "Khmer Organic Cooperative has been a pioneer in organic farming and a <em>vocal champion of local products</em> since 2014.",
+    "photoAlt": "A farmer smiling while tending organic greens in a shaded greenhouse",
+    "philosophyLabel": "Our philosophy",
+    "philosophy": "We started Khmer Organic Cooperative in 2014 with a dedicated team of agronomists and experts to support local farmers and build <b>healthy, equitable, sustainable and resilient food systems in Cambodia.</b>",
+    "philosophyNote": "We are proud to showcase Cambodia's rich agricultural and culinary heritage, and look forward to sharing them with you.",
+    "valuesIntro": "Our core values drive everything we do.",
+    "visionLabel": "Our vision",
+    "vision": "Khmer Organic offers healthy food and quality of life for everyone",
+    "missionLabel": "Our mission",
+    "mission": "To promote organic farming and to supply quality organic produce to all consumers in Cambodia and beyond. To have our clients value the benefits of organic agriculture for their health, the environment and a social-economic development in Cambodia.",
+    "valuesLabel": "Our values",
+    "values": [
+      "Integrity",
+      "Quality",
+      "Innovation",
+      "Commitment",
+      "Wellbeing",
+      "Social responsibility"
+    ]
+  },
+  "story": {
+    "label": "Company · The Khmer Organic Cooperative story",
+    "title": "10+ years of <b>organic agriculture.</b>",
+    "timeline": [
+      {
+        "year": "2014",
+        "text": "Starting with two farms and one shop, we quickly grew into a leader in the organic movement."
+      },
+      {
+        "year": "2017",
+        "text": "We earned EU and USDA certifications and launched our contract farming system to support smallholder farmers."
+      },
+      {
+        "year": "2018",
+        "text": "We scaled production, expanded our offerings, and entered the wholesale market."
+      },
+      {
+        "year": "Today",
+        "text": "We continue to increase organic food access, scale production, and export premium Cambodian products globally."
+      }
+    ],
+    "awardsTitle": "Our Awards",
+    "awards": [
+      {
+        "year": "2019",
+        "title": "The ASEAN Rural Development & Poverty Eradication Leadership Award"
+      },
+      {
+        "year": "2021",
+        "title": "The CSR Excellence Award from The American Chamber of Commerce in Cambodia"
+      },
+      {
+        "year": "2021",
+        "title": "The CSR Sustainable Production Award from The European Chamber of Commerce in Cambodia"
+      }
+    ]
+  },
+  "partners": {
+    "title": "We are their <b>trusted partner</b>",
+    "intro": "We currently supply to 100+ Major supermarkets, shops, and other retailers across Cambodia."
+  },
+  "news": {
+    "label": "News",
+    "title": "Meet <b>us.</b>",
+    "allNews": "All news",
+    "tag": "Trade fair",
+    "readStory": "Read the story",
+    "backToNews": "All news",
+    "backToHome": "Back to home"
+  },
+  "enquiry": {
+    "label": "B2B enquiry",
+    "title": "Let's discuss your <b>sourcing requirements</b>",
+    "intro": "Request product specifications, samples or pricing from our export team.",
+    "photoAlt": "Khmer Organic palm sugar, beans and cashews in a woven basket beside the company profile, at a display table",
+    "productsLegend": "Product of interest",
+    "chips": ["Pepper", "Cashews", "Palm Sugar", "Chili", "Honey"],
+    "fields": {
+      "firstName": "First name",
+      "lastName": "Last name",
+      "company": "Company",
+      "country": "Country",
+      "email": "Work email",
+      "format": "Required format",
+      "quantity": "Estimated quantity",
+      "deliveryDate": "Target delivery date",
+      "packaging": "Packaging requirements",
+      "message": "Message"
+    },
+    "submit": "Request specifications, samples or pricing",
+    "sending": "Sending",
+    "honeypot": "Leave this field empty",
+    "errors": {
+      "emailRequired": "Enter your work email.",
+      "emailInvalid": "Enter a valid email address, for example name@company.com.",
+      "tooLong": "This entry is too long. Please shorten it."
+    },
+    "status": {
+      "success": "Thank you. Your enquiry has been sent to our export team.",
+      "invalid": "Please check the highlighted field.",
+      "rateLimited": "Too many enquiries were sent from this connection. Please try again later.",
+      "error": "Sorry, your enquiry could not be sent. Please try again later."
+    }
+  },
+  "notFound": {
+    "label": "404",
+    "title": "Page not found",
+    "text": "The page you are looking for does not exist or has moved.",
+    "home": "Back to home"
+  },
+  "footer": {
+    "tagline": "Unique products from Cambodia to the world.",
+    "explore": "Explore",
+    "contact": "Contact details",
+    "follow": "Follow",
+    "phone": "(+855) 12 599 754",
+    "addressLine1": "No. 206, Str. 63, Sangkat BKK1",
+    "addressLine2": "Chamkamon Phnom Penh, Cambodia 12110",
+    "facebook": "Khmer Organic Cooperative",
+    "linkedin": "Khmer Organic Cooperative",
+    "instagram": "@khmer.organic",
+    "copyright": "© 2026 Khmer Organic Cooperative Co., Ltd",
+    "city": "Phnom Penh, Cambodia"
+  }
+}

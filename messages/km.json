@@ -1,0 +1,165 @@
+{
+  "_note": "Khmer UI strings from the approved design. All must be reviewed by a native Khmer speaker before launch. Values starting with TODO(client) fall back to English.",
+  "meta": {
+    "title": "TODO(client): Khmer translation",
+    "description": "TODO(client): Khmer translation",
+    "newsTitle": "TODO(client): Khmer translation",
+    "newsDescription": "TODO(client): Khmer translation"
+  },
+  "a11y": {
+    "skipLink": "TODO(client): Khmer translation",
+    "homeLink": "TODO(client): Khmer translation",
+    "logoAlt": "TODO(client): Khmer translation",
+    "mainNav": "TODO(client): Khmer translation",
+    "menu": "TODO(client): Khmer translation",
+    "openMenu": "TODO(client): Khmer translation",
+    "closeMenu": "TODO(client): Khmer translation",
+    "language": "TODO(client): Khmer translation",
+    "footerNav": "TODO(client): Khmer translation"
+  },
+  "nav": {
+    "home": "ទំព័រដើម",
+    "products": "ផលិតផល",
+    "quality": "គុណភាព និងការតាមដាន",
+    "company": "ក្រុមហ៊ុន",
+    "news": "ព័ត៌មាន",
+    "contact": "ទំនាក់ទំនង",
+    "enquiry": "ផ្ញើសំណួរ",
+    "enquireShort": "ផ្ញើសំណួរ"
+  },
+  "hero": {
+    "label": "កម្ពុជា · គ្រឿងផ្សំកសិកម្ម · នាំចេញ B2B",
+    "title": "គ្រឿងផ្សំ<b>កម្ពុជា</b> ដែលអាចតាមដានប្រភពបាន សម្រាប់អ្នកទិញទូទាំងពិភពលោក",
+    "intro": "សហករណ៍ខ្មែរអ័រហ្គានិក ផ្គត់ផ្គង់ម្រេច គ្រាប់ស្វាយចន្ទី ស្ករត្នោត ម្ទេស និងទឹកឃ្មុំកម្ពុជាប្រកបដោយគុណភាព ដែលប្រមូលពីសហគមន៍កសិករក្នុងស្រុក។",
+    "ctaPrimary": "ស្នើសុំព័ត៌មានផលិតផល",
+    "ctaSecondary": "មើលផលិតផល",
+    "photoAlt": "TODO(client): Khmer translation",
+    "seal": "TODO(client): Khmer translation",
+    "stats": "TODO(client): Khmer translation"
+  },
+  "products": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "intro": "TODO(client): Khmer translation",
+    "tablist": "TODO(client): Khmer translation",
+    "photoToCome": "TODO(client): Khmer translation",
+    "galleryLabel": "TODO(client): Khmer translation",
+    "galleryPrev": "TODO(client): Khmer translation",
+    "galleryNext": "TODO(client): Khmer translation"
+  },
+  "tasting": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "intro": "TODO(client): Khmer translation",
+    "items": "TODO(client): Khmer translation"
+  },
+  "valueChain": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "steps": "TODO(client): Khmer translation"
+  },
+  "guarantee": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "certTitle": "TODO(client): Khmer translation",
+    "certCurrent": "TODO(client): Khmer translation",
+    "inProgressLabel": "TODO(client): Khmer translation",
+    "inProgress": "TODO(client): Khmer translation",
+    "faqLabel": "TODO(client): Khmer translation",
+    "faqs": "TODO(client): Khmer translation"
+  },
+  "statement": {
+    "label": "TODO(client): Khmer translation",
+    "text": "TODO(client): Khmer translation",
+    "photoAlt": "TODO(client): Khmer translation"
+  },
+  "company": {
+    "label": "TODO(client): Khmer translation",
+    "statement": "TODO(client): Khmer translation",
+    "photoAlt": "TODO(client): Khmer translation",
+    "philosophyLabel": "TODO(client): Khmer translation",
+    "philosophy": "TODO(client): Khmer translation",
+    "philosophyNote": "TODO(client): Khmer translation",
+    "valuesIntro": "TODO(client): Khmer translation",
+    "visionLabel": "TODO(client): Khmer translation",
+    "vision": "TODO(client): Khmer translation",
+    "missionLabel": "TODO(client): Khmer translation",
+    "mission": "TODO(client): Khmer translation",
+    "valuesLabel": "TODO(client): Khmer translation",
+    "values": "TODO(client): Khmer translation"
+  },
+  "story": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "timeline": "TODO(client): Khmer translation",
+    "awardsTitle": "TODO(client): Khmer translation",
+    "awards": "TODO(client): Khmer translation"
+  },
+  "partners": {
+    "title": "TODO(client): Khmer translation",
+    "intro": "TODO(client): Khmer translation"
+  },
+  "news": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "allNews": "TODO(client): Khmer translation",
+    "tag": "TODO(client): Khmer translation",
+    "readStory": "TODO(client): Khmer translation",
+    "backToNews": "TODO(client): Khmer translation",
+    "backToHome": "TODO(client): Khmer translation"
+  },
+  "enquiry": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "intro": "TODO(client): Khmer translation",
+    "photoAlt": "TODO(client): Khmer translation",
+    "productsLegend": "TODO(client): Khmer translation",
+    "chips": "TODO(client): Khmer translation",
+    "fields": {
+      "firstName": "TODO(client): Khmer translation",
+      "lastName": "TODO(client): Khmer translation",
+      "company": "TODO(client): Khmer translation",
+      "country": "TODO(client): Khmer translation",
+      "email": "TODO(client): Khmer translation",
+      "format": "TODO(client): Khmer translation",
+      "quantity": "TODO(client): Khmer translation",
+      "deliveryDate": "TODO(client): Khmer translation",
+      "packaging": "TODO(client): Khmer translation",
+      "message": "TODO(client): Khmer translation"
+    },
+    "submit": "TODO(client): Khmer translation",
+    "sending": "TODO(client): Khmer translation",
+    "honeypot": "TODO(client): Khmer translation",
+    "errors": {
+      "emailRequired": "TODO(client): Khmer translation",
+      "emailInvalid": "TODO(client): Khmer translation",
+      "tooLong": "TODO(client): Khmer translation"
+    },
+    "status": {
+      "success": "TODO(client): Khmer translation",
+      "invalid": "TODO(client): Khmer translation",
+      "rateLimited": "TODO(client): Khmer translation",
+      "error": "TODO(client): Khmer translation"
+    }
+  },
+  "notFound": {
+    "label": "TODO(client): Khmer translation",
+    "title": "TODO(client): Khmer translation",
+    "text": "TODO(client): Khmer translation",
+    "home": "TODO(client): Khmer translation"
+  },
+  "footer": {
+    "tagline": "TODO(client): Khmer translation",
+    "explore": "TODO(client): Khmer translation",
+    "contact": "TODO(client): Khmer translation",
+    "follow": "TODO(client): Khmer translation",
+    "phone": "TODO(client): Khmer translation",
+    "addressLine1": "TODO(client): Khmer translation",
+    "addressLine2": "TODO(client): Khmer translation",
+    "facebook": "TODO(client): Khmer translation",
+    "linkedin": "TODO(client): Khmer translation",
+    "instagram": "TODO(client): Khmer translation",
+    "copyright": "TODO(client): Khmer translation",
+    "city": "TODO(client): Khmer translation"
+  }
+}
