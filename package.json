@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "check": "pnpm typecheck && pnpm lint && pnpm format:check"
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check",
+    "telegram:chat-id": "node --env-file=.env.local scripts/telegram-chat-id.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -19,8 +20,8 @@
     "next-intl": "^4.17.3",
     "next-mdx-remote": "^6.0.0",
     "react": "19.3.1",
+    "react-day-picker": "^10.0.3",
     "react-dom": "19.3.1",
-    "resend": "^6.45.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

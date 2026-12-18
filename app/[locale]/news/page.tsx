@@ -23,9 +23,9 @@ export async function generateMetadata({ params }: PageProps<"/[locale]/news">):
 }
 
 export default async function NewsListPage({ params }: PageProps<"/[locale]/news">) {
-  await resolveLocale(params);
+  const locale = await resolveLocale(params);
   const t = await getTranslations("news");
-  const posts = getAllNews();
+  const posts = getAllNews(locale);
 
   return (
     <section className="bg-cream py-[72px] md:py-24 lg:py-[120px]">

@@ -1,21 +1,21 @@
 {
-  "_note": "Khmer UI strings from the approved design. All must be reviewed by a native Khmer speaker before launch. Values starting with TODO(client) fall back to English.",
+  "_note": "Khmer translation of all UI and website copy. Proper nouns, brand handles, and international certification/standard acronyms without standard Khmer equivalents are kept in English.",
   "meta": {
-    "title": "TODO(client): Khmer translation",
-    "description": "TODO(client): Khmer translation",
-    "newsTitle": "TODO(client): Khmer translation",
-    "newsDescription": "TODO(client): Khmer translation"
+    "title": "សហករណ៍ខ្មែរអ័រហ្គានិក | គ្រឿងផ្សំកម្ពុជាដែលអាចតាមដានប្រភពបាន សម្រាប់អ្នកទិញទូទាំងពិភពលោក",
+    "description": "សហករណ៍ខ្មែរអ័រហ្គានិក ផ្គត់ផ្គង់ម្រេច គ្រាប់ស្វាយចន្ទី ស្ករត្នោត ម្ទេស និងទឹកឃ្មុំកម្ពុជាប្រកបដោយគុណភាព ដែលប្រមូលពីសហគមន៍កសិករក្នុងស្រុក",
+    "newsTitle": "ព័ត៌មាន | សហករណ៍ខ្មែរអ័រហ្គានិក",
+    "newsDescription": "ព័ត៌មានពីសហករណ៍ខ្មែរអ័រហ្គានិក នៅតាមពិព័រណ៍ពាណិជ្ជកម្មអន្តរជាតិ"
   },
   "a11y": {
-    "skipLink": "TODO(client): Khmer translation",
-    "homeLink": "TODO(client): Khmer translation",
-    "logoAlt": "TODO(client): Khmer translation",
-    "mainNav": "TODO(client): Khmer translation",
-    "menu": "TODO(client): Khmer translation",
-    "openMenu": "TODO(client): Khmer translation",
-    "closeMenu": "TODO(client): Khmer translation",
-    "language": "TODO(client): Khmer translation",
-    "footerNav": "TODO(client): Khmer translation"
+    "skipLink": "រំលងទៅខ្លឹមសារសំខាន់",
+    "homeLink": "ទំព័រដើម សហករណ៍ខ្មែរអ័រហ្គានិក",
+    "logoAlt": "សហករណ៍ខ្មែរអ័រហ្គានិក",
+    "mainNav": "ម៉ឺនុយសំខាន់",
+    "menu": "ម៉ឺនុយ",
+    "openMenu": "បើកម៉ឺនុយ",
+    "closeMenu": "បិទម៉ឺនុយ",
+    "language": "ភាសា",
+    "footerNav": "ម៉ឺនុយខាងក្រោម"
   },
   "nav": {
     "home": "ទំព័រដើម",
@@ -30,136 +30,262 @@
   "hero": {
     "label": "កម្ពុជា · គ្រឿងផ្សំកសិកម្ម · នាំចេញ B2B",
     "title": "គ្រឿងផ្សំ<b>កម្ពុជា</b> ដែលអាចតាមដានប្រភពបាន សម្រាប់អ្នកទិញទូទាំងពិភពលោក",
-    "intro": "សហករណ៍ខ្មែរអ័រហ្គានិក ផ្គត់ផ្គង់ម្រេច គ្រាប់ស្វាយចន្ទី ស្ករត្នោត ម្ទេស និងទឹកឃ្មុំកម្ពុជាប្រកបដោយគុណភាព ដែលប្រមូលពីសហគមន៍កសិករក្នុងស្រុក។",
+    "intro": "សហករណ៍ខ្មែរអ័រហ្គានិក ផ្គត់ផ្គង់ម្រេច គ្រាប់ស្វាយចន្ទី ស្ករត្នោត ម្ទេស និងទឹកឃ្មុំកម្ពុជាប្រកបដោយគុណភាព ដែលប្រមូលពីសហគមន៍កសិករក្នុងស្រុក",
     "ctaPrimary": "ស្នើសុំព័ត៌មានផលិតផល",
     "ctaSecondary": "មើលផលិតផល",
-    "photoAlt": "TODO(client): Khmer translation",
-    "seal": "TODO(client): Khmer translation",
-    "stats": "TODO(client): Khmer translation"
+    "photoAlt": "ឧបករណ៍កិនម្រេច និងថង់ម្រេចកំពតទម្ងន់ 100g របស់ខ្មែរអ័រហ្គានិក ក្នុងកន្ត្រកត្បាញ",
+    "seal": "ORGANIC SINCE 2014 · KHMER ORGANIC · ",
+    "stats": [
+      {
+        "value": "1000+",
+        "label": "កសិករ និងសិប្បករ"
+      },
+      {
+        "value": "2017",
+        "label": "វិញ្ញាបនបត្រ EU និង USDA"
+      },
+      {
+        "value": "10+",
+        "label": "ឆ្នាំនៃកសិកម្មសរីរាង្គ"
+      },
+      {
+        "value": "100+",
+        "label": "ផ្សារទំនើប ហាងលក់ទំនិញ និងអ្នកលក់រាយធំៗទូទាំងប្រទេសកម្ពុជា"
+      }
+    ]
   },
   "products": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "intro": "TODO(client): Khmer translation",
-    "tablist": "TODO(client): Khmer translation",
-    "photoToCome": "TODO(client): Khmer translation",
-    "galleryLabel": "TODO(client): Khmer translation",
-    "galleryPrev": "TODO(client): Khmer translation",
-    "galleryNext": "TODO(client): Khmer translation"
+    "label": "ផលិតផលនាំចេញរបស់យើង",
+    "title": "គ្រឿងផ្សំពិសេស <b>មានឫសគល់ពីទឹកដីដើម</b>",
+    "intro": "ស្វែងយល់ពីផលិតផលកម្ពុជា 5 ប្រភេទ ដែលប្រមូលទិញពីសហគមន៍ផលិតករដែលមានបទពិសោធន៍ សូមទាក់ទងក្រុមការងាររបស់យើង សម្រាប់ឯកសារបញ្ជាក់ផលិតផល លក្ខណៈបច្ចេកទេស និងសំណាកគំរូ",
+    "tablist": "ផលិតផល",
+    "photoToCome": "រូបភាពផលិតផលនឹងមានក្នុងពេលឆាប់ៗ",
+    "galleryLabel": "រូបភាព {name}",
+    "galleryPrev": "រូបភាពមុន",
+    "galleryNext": "រូបភាពបន្ទាប់"
   },
   "tasting": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "intro": "TODO(client): Khmer translation",
-    "items": "TODO(client): Khmer translation"
+    "label": "លក្ខណៈរសជាតិម្រេចខ្មែរអ័រហ្គានិក",
+    "title": "ម្រេចកំពតមានប្រវត្តិសាស្ត្រ <b>សម្បូរបែបដូចរសជាតិរបស់វាដែរ</b>",
+    "intro": "ម្រេចពិសេសនេះត្រូវបានដាំដុះនៅខេត្តកំពត ប្រទេសកម្ពុជា និងត្រូវបានទទួលស្គាល់ជាផលិតផលសម្គាល់ភូមិសាស្ត្រការពារ (PGI) តាំងពីឆ្នាំ 2010",
+    "items": [
+      {
+        "name": "ម្រេចស",
+        "note": "ក្លិនឈ្ងុយស្រទន់ ក្លិនផ្កា និងក្រូចឆ្មា ជាមួយរសជាតិហឹរស្រាល",
+        "alt": "គ្រាប់ម្រេចសកំពត"
+      },
+      {
+        "name": "ម្រេចខ្មៅ",
+        "note": "ក្លិនឈ្ងុយមុត ហឹរខ្លាំង ក្លិនឈើស្រាលៗ និងមានជាតិផ្អែមបន្តិច",
+        "alt": "គ្រាប់ម្រេចខ្មៅកំពត"
+      },
+      {
+        "name": "ម្រេចក្រហម",
+        "note": "រស់រវើក ក្លិនផ្លែឈើ ហឹរល្មម និងមានរសជាតិផ្អែមជូរស្រាល",
+        "alt": "គ្រាប់ម្រេចក្រហមកំពត"
+      }
+    ]
   },
   "valueChain": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "steps": "TODO(client): Khmer translation"
+    "label": "គុណភាព និងការតាមដាន · ខ្សែសង្វាក់តម្លៃរបស់យើង",
+    "title": "ពីប្រភពដើម <b>ដល់ដៃអ្នកទិញ</b>",
+    "steps": [
+      {
+        "title": "ការប្រមូលទិញវត្ថុធាតុដើម",
+        "text": "យើងប្រមូលទិញគ្រឿងផ្សំដែលដាំដុះក្នុងស្រុកយ៉ាងយកចិត្តទុកដាក់ ពីសហគមន៍កសិករនៅទូទាំងប្រទេសកម្ពុជា",
+        "alt": "កសិករកំពុងប្រមូលផលម្រេចពីដើមដាក់ក្នុងការុង"
+      },
+      {
+        "title": "ការកែច្នៃ",
+        "text": "យើងបង្កើនតម្លៃដល់វត្ថុធាតុដើមគុណភាពខ្ពស់ពីសហគមន៍កសិករប្រកបដោយនិរន្តរភាព តាមរយៈការកែច្នៃចំណីអាហារស្តង់ដារខ្ពស់",
+        "alt": "ដៃកាន់គ្រាប់ម្រេចខ្មៅស្ងួតលើថាសហាល"
+      },
+      {
+        "title": "វិញ្ញាបនបត្រ និងការវេចខ្ចប់",
+        "text": "ផលិតផលត្រូវបានរៀបចំ វេចខ្ចប់ និងបិទស្លាកសញ្ញាស្របតាមស្តង់ដារសរីរាង្គ និងសុវត្ថិភាពចំណីអាហារ រោងចក្រកែច្នៃដែលមានវិញ្ញាបនបត្រសរីរាង្គ ស្ថិតនៅរាជធានីភ្នំពេញ",
+        "alt": "ប្រអប់កាដូផលិតផលកម្ពុជា រួមទាំងម្រេចក្រហមកំពត ចងបូពណ៌បៃតង"
+      },
+      {
+        "title": "ការចែកចាយ",
+        "text": "ផលិតផលរបស់យើងមានលក់នៅក្នុងហាងរបស់យើង ផ្សារទំនើបក្នុងស្រុក និងតាមអនឡាញ ព្រមទាំងត្រៀមខ្លួនរួចជាស្រេចសម្រាប់ទីផ្សារនាំចេញ",
+        "alt": "ការតាំងបង្ហាញដបគ្រាប់ស្វាយចន្ទីខ្មែរអ័រហ្គានិកនៅក្នុងហាង"
+      }
+    ]
   },
   "guarantee": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "certTitle": "TODO(client): Khmer translation",
-    "certCurrent": "TODO(client): Khmer translation",
-    "inProgressLabel": "TODO(client): Khmer translation",
-    "inProgress": "TODO(client): Khmer translation",
-    "faqLabel": "TODO(client): Khmer translation",
-    "faqs": "TODO(client): Khmer translation"
+    "label": "ការធានារបស់យើង",
+    "title": "គុណភាពដែលអ្នកអាចភ្លក់រសជាតិបាន <b>ស្តង់ដារដែលអ្នកអាចជឿទុកចិត្តបាន</b>",
+    "certTitle": "វិញ្ញាបនបត្ររបស់យើង",
+    "certCurrent": "បច្ចុប្បន្ន",
+    "inProgressLabel": "កំពុងដំណើរការ",
+    "inProgress": "FSCC22000 និង ISO22000",
+    "faqLabel": "តើសរីរាង្គមានន័យដូចម្តេច?",
+    "faqs": [
+      {
+        "q": "តើសរីរាង្គមានន័យដូចម្តេច?",
+        "a": "ស្តង់ដារសរីរាង្គកំណត់បទប្បញ្ញត្តិសម្រាប់របៀបដាំដុះ ការគ្រប់គ្រង និងការបិទស្លាកសញ្ញាផលិតផលកសិកម្ម ស្ថាប័នផ្តល់វិញ្ញាបនបត្រជាអ្នកត្រួតពិនិត្យផ្ទៀងផ្ទាត់ថាបទប្បញ្ញត្តិទាំងនេះត្រូវបានអនុវត្តត្រឹមត្រូវ"
+      },
+      {
+        "q": "វិសាលភាពដែលគ្របដណ្តប់",
+        "a": "សហករណ៍ខ្មែរអ័រហ្គានិក បានទទួលវិញ្ញាបនបត្រ EU Organic និង USDA Organic សម្រាប់កសិដ្ឋានរបស់ខ្លួនតាំងពីឆ្នាំ 2017 វិញ្ញាបនបត្រត្រូវបានធ្វើបច្ចុប្បន្នភាពជារៀងរាល់ឆ្នាំ វិញ្ញាបនបត្របច្ចុប្បន្នបង្ហាញឈ្មោះកសិដ្ឋាន និងផលិតផលដែលស្ថិតក្រោមការគ្របដណ្តប់"
+      },
+      {
+        "q": "របៀបដែលយើងដាំដុះ",
+        "a": "យើងបណ្តុះបណ្តាល និងគាំទ្រកសិករឱ្យអនុវត្តតាមវិធានសរីរាង្គ ពួកគេអាចប្រើប្រាស់តែធាតុចូលកសិកម្មដែលអនុញ្ញាតដោយស្តង់ដារប៉ុណ្ណោះ យើងមាននីតិវិធីធានាគុណភាព (QA) ច្បាស់លាស់"
+      },
+      {
+        "q": "របៀបដែលយើងត្រួតពិនិត្យ",
+        "a": "កសិករកត់ត្រាអ្វីដែលពួកគេដាំដុះ ប្រើប្រាស់ និងប្រមូលផល ស្ថាប័នផ្តល់វិញ្ញាបនបត្រចុះត្រួតពិនិត្យកសិដ្ឋាន ពិនិត្យកំណត់ត្រា និងអាចស្នើសុំការធ្វើតេស្តមន្ទីរពិសោធន៍ផងដែរ"
+      },
+      {
+        "q": "របៀបដែលយើងគ្រប់គ្រង និងតាមដានប្រភព",
+        "a": "នៅរោងចក្រវេចខ្ចប់របស់យើង យើងរក្សាផលិតផលសរីរាង្គដាច់ដោយឡែក និងប្រើប្រាស់ស្លាកសម្គាល់ឡូតិ៍ផលិតកម្ម (batch labels) និងកំណត់ត្រា ដើម្បីតាមដានប្រភពត្រឡប់ទៅកសិដ្ឋានដើមវិញ"
+      },
+      {
+        "q": "អត្ថន័យសម្រាប់អតិថិជនរបស់យើង",
+        "a": "អ្នកអាចពិនិត្យមើលប្រភពដើមនៃផលិតផលរបស់អ្នក ស្តង់ដារសរីរាង្គដែលផលិតផលនោះអនុវត្តតាម និងថាតើផលិតផលនោះត្រូវបានគ្របដណ្តប់ដោយវិញ្ញាបនបត្រឬអត់"
+      }
+    ]
   },
   "statement": {
-    "label": "TODO(client): Khmer translation",
-    "text": "TODO(client): Khmer translation",
-    "photoAlt": "TODO(client): Khmer translation"
+    "label": "មោទនភាពផលិតផលកម្ពុជា",
+    "text": "យើងសហការជាមួយ <b>កសិករ និងសិប្បករជាង 1000 នាក់</b> ដើម្បីនាំមកជូនអ្នកនូវកសិផលសរីរាង្គ និងអាហារគុណភាពខ្ពស់",
+    "photoAlt": "កសិករកំពុងញញឹមកាន់ផ្កាខាត់ណាទើបប្រមូលផលថ្មីៗ"
   },
   "company": {
-    "label": "TODO(client): Khmer translation",
-    "statement": "TODO(client): Khmer translation",
-    "photoAlt": "TODO(client): Khmer translation",
-    "philosophyLabel": "TODO(client): Khmer translation",
-    "philosophy": "TODO(client): Khmer translation",
-    "philosophyNote": "TODO(client): Khmer translation",
-    "valuesIntro": "TODO(client): Khmer translation",
-    "visionLabel": "TODO(client): Khmer translation",
-    "vision": "TODO(client): Khmer translation",
-    "missionLabel": "TODO(client): Khmer translation",
-    "mission": "TODO(client): Khmer translation",
-    "valuesLabel": "TODO(client): Khmer translation",
-    "values": "TODO(client): Khmer translation"
+    "label": "ក្រុមហ៊ុន · អំពីយើង",
+    "statement": "សហករណ៍ខ្មែរអ័រហ្គានិក បានក្លាយជាអ្នកត្រួសត្រាយផ្លូវក្នុងវិស័យកសិកម្មសរីរាង្គ និងជា <em>អ្នកគាំទ្រដ៏សកម្មនៃផលិតផលក្នុងស្រុក</em> តាំងពីឆ្នាំ 2014",
+    "photoAlt": "កសិករកំពុងញញឹមពេលថែទាំបន្លែសរីរាង្គនៅក្នុងផ្ទះកញ្ចក់",
+    "philosophyLabel": "ទស្សនវិជ្ជារបស់យើង",
+    "philosophy": "យើងបានបង្កើតសហករណ៍ខ្មែរអ័រហ្គានិកក្នុងឆ្នាំ 2014 ជាមួយក្រុមវិស្វករកសិកម្ម និងអ្នកជំនាញដែលប្តេជ្ញាចិត្ត ដើម្បីគាំទ្រកសិករក្នុងស្រុក និងកសាង <b>ប្រព័ន្ធស្បៀងអាហារដែលមានសុខភាពល្អ សមធម៌ និរន្តរភាព និងភាពធន់នៅកម្ពុជា</b>",
+    "philosophyNote": "យើងមានមោទនភាពក្នុងការបង្ហាញពីមរតកកសិកម្ម និងសិល្បៈម្ហូបអាហារដ៏សម្បូរបែបរបស់កម្ពុជា ហើយទន្ទឹងរង់ចាំចែករំលែកវាជូនអ្នក",
+    "valuesIntro": "គុណតម្លៃស្នូលរបស់យើង ជាកម្លាំងជំរុញគ្រប់សកម្មភាពរបស់យើង",
+    "visionLabel": "ចក្ខុវិស័យរបស់យើង",
+    "vision": "សហករណ៍ខ្មែរអ័រហ្គានិក ផ្តល់ជូនអាហារដែលមានសុខភាពល្អ និងគុណភាពជីវិតកាន់តែប្រសើរសម្រាប់មនុស្សគ្រប់គ្នា",
+    "missionLabel": "បេសកកម្មរបស់យើង",
+    "mission": "លើកកម្ពស់កសិកម្មសរីរាង្គ និងផ្គត់ផ្គង់ផលិតផលសរីរាង្គប្រកបដោយគុណភាពជូនអ្នកប្រើប្រាស់ទាំងអស់នៅកម្ពុជា និងក្រៅប្រទេស ធ្វើឱ្យអតិថិជនរបស់យើងឱ្យតម្លៃលើអត្ថប្រយោជន៍នៃកសិកម្មសរីរាង្គចំពោះសុខភាព បរិស្ថាន និងការអភិវឌ្ឍសេដ្ឋកិច្ច-សង្គមនៅកម្ពុជា",
+    "valuesLabel": "គុណតម្លៃរបស់យើង",
+    "values": [
+      "សុចរិតភាព",
+      "គុណភាព",
+      "នវានុវត្តន៍",
+      "ការប្តេជ្ញាចិត្ត",
+      "សុខុមាលភាព",
+      "ទំនួលខុសត្រូវសង្គម"
+    ]
   },
   "story": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "timeline": "TODO(client): Khmer translation",
-    "awardsTitle": "TODO(client): Khmer translation",
-    "awards": "TODO(client): Khmer translation"
+    "label": "ក្រុមហ៊ុន · ដំណើររឿងរបស់សហករណ៍ខ្មែរអ័រហ្គានិក",
+    "title": "ជាង 10 ឆ្នាំនៃ <b>កសិកម្មសរីរាង្គ</b>",
+    "timeline": [
+      {
+        "year": "2014",
+        "text": "ចាប់ផ្តើមពីកសិដ្ឋានពីរ និងហាងលក់ទំនិញមួយ យើងបានរីកចម្រើនយ៉ាងឆាប់រហ័សក្លាយជាអ្នកដឹកនាំក្នុងចលនាកសិកម្មសរីរាង្គ"
+      },
+      {
+        "year": "2017",
+        "text": "យើងទទួលបានវិញ្ញាបនបត្រ EU និង USDA ព្រមទាំងបានចាប់ផ្តើមប្រព័ន្ធកសិកម្មតាមកិច្ចសន្យា ដើម្បីគាំទ្រកសិករខ្នាតតូច"
+      },
+      {
+        "year": "2018",
+        "text": "យើងបានពង្រីកផលិតកម្ម បង្កើនប្រភេទផលិតផល និងឈានចូលទីផ្សារលក់ដុំ"
+      },
+      {
+        "year": "បច្ចុប្បន្ន",
+        "text": "យើងបន្តបង្កើនលទ្ធភាពទទួលបានអាហារសរីរាង្គ ពង្រីកផលិតកម្ម និងនាំចេញផលិតផលកម្ពុជាលំដាប់ខ្ពស់ទៅកាន់ទីផ្សារពិភពលោក"
+      }
+    ],
+    "awardsTitle": "ពានរង្វាន់របស់យើង",
+    "awards": [
+      {
+        "year": "2019",
+        "title": "ពានរង្វាន់ភាពជាអ្នកដឹកនាំអភិវឌ្ឍន៍ជនបទ និងលុបបំបាត់ភាពក្រីក្រអាស៊ាន (ASEAN)"
+      },
+      {
+        "year": "2021",
+        "title": "ពានរង្វាន់ឧត្តមភាព CSR ពីសភាពាណិជ្ជកម្មអាមេរិកនៅកម្ពុជា (AmCham)"
+      },
+      {
+        "year": "2021",
+        "title": "ពានរង្វាន់ផលិតកម្មប្រកបដោយនិរន្តរភាព CSR ពីសភាពាណិជ្ជកម្មអឺរ៉ុបនៅកម្ពុជា (EuroCham)"
+      }
+    ]
   },
   "partners": {
-    "title": "TODO(client): Khmer translation",
-    "intro": "TODO(client): Khmer translation"
+    "title": "យើងជា <b>ដៃគូដែលពួកគេទុកចិត្ត</b>",
+    "intro": "បច្ចុប្បន្ន យើងកំពុងផ្គត់ផ្គង់ដល់ផ្សារទំនើប ហាងលក់ទំនិញ និងអ្នកលក់រាយធំៗជាង 100 កន្លែងទូទាំងប្រទេសកម្ពុជា"
   },
   "news": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "allNews": "TODO(client): Khmer translation",
-    "tag": "TODO(client): Khmer translation",
-    "readStory": "TODO(client): Khmer translation",
-    "backToNews": "TODO(client): Khmer translation",
-    "backToHome": "TODO(client): Khmer translation"
+    "label": "ព័ត៌មាន",
+    "title": "ជួបជាមួយ <b>ពួកយើង</b>",
+    "allNews": "ព័ត៌មានទាំងអស់",
+    "tag": "ពិព័រណ៍ពាណិជ្ជកម្ម",
+    "readStory": "អានអត្ថបទ",
+    "backToNews": "ព័ត៌មានទាំងអស់",
+    "backToHome": "ត្រឡប់ទៅទំព័រដើម"
   },
   "enquiry": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "intro": "TODO(client): Khmer translation",
-    "photoAlt": "TODO(client): Khmer translation",
-    "productsLegend": "TODO(client): Khmer translation",
-    "chips": "TODO(client): Khmer translation",
+    "label": "សំណួរអាជីវកម្ម B2B",
+    "title": "ពិភាក្សាអំពី <b>តម្រូវការបញ្ជាទិញរបស់អ្នក</b>",
+    "intro": "ស្នើសុំលក្ខណៈបច្ចេកទេសផលិតផល សំណាកគំរូ ឬតម្លៃ ពីក្រុមការងារនាំចេញរបស់យើង",
+    "photoAlt": "ស្ករត្នោត សណ្តែក និងគ្រាប់ស្វាយចន្ទីខ្មែរអ័រហ្គានិកនៅក្នុងកន្ត្រកត្បាញ ក្បែរសៀវភៅព័ត៌មានក្រុមហ៊ុនលើតុតាំងបង្ហាញ",
+    "productsLegend": "ផលិតផលដែលចាប់អារម្មណ៍",
+    "chips": [
+      "ម្រេច",
+      "គ្រាប់ស្វាយចន្ទី",
+      "ស្ករត្នោត",
+      "ម្ទេស",
+      "ទឹកឃ្មុំ"
+    ],
     "fields": {
-      "firstName": "TODO(client): Khmer translation",
-      "lastName": "TODO(client): Khmer translation",
-      "company": "TODO(client): Khmer translation",
-      "country": "TODO(client): Khmer translation",
-      "email": "TODO(client): Khmer translation",
-      "format": "TODO(client): Khmer translation",
-      "quantity": "TODO(client): Khmer translation",
-      "deliveryDate": "TODO(client): Khmer translation",
-      "packaging": "TODO(client): Khmer translation",
-      "message": "TODO(client): Khmer translation"
+      "firstName": "នាមខ្លួន",
+      "lastName": "នាមត្រកូល",
+      "company": "ក្រុមហ៊ុន",
+      "country": "ប្រទេស",
+      "email": "អ៊ីមែលការងារ",
+      "format": "ទម្រង់ផលិតផលដែលត្រូវការ",
+      "quantity": "បរិមាណប៉ាន់ស្មាន",
+      "deliveryDate": "កាលបរិច្ឆេទដឹកជញ្ជូនគោលដៅ",
+      "packaging": "តម្រូវការវេចខ្ចប់",
+      "message": "សារ"
     },
-    "submit": "TODO(client): Khmer translation",
-    "sending": "TODO(client): Khmer translation",
-    "honeypot": "TODO(client): Khmer translation",
+    "submit": "ស្នើសុំលក្ខណៈបច្ចេកទេស សំណាកគំរូ ឬតម្លៃ",
+    "sending": "កំពុងផ្ញើ",
+    "honeypot": "ទុកប្រអប់នេះឱ្យនៅទំនេរ",
     "errors": {
-      "emailRequired": "TODO(client): Khmer translation",
-      "emailInvalid": "TODO(client): Khmer translation",
-      "tooLong": "TODO(client): Khmer translation"
+      "emailRequired": "សូមបញ្ចូលអ៊ីមែលការងាររបស់អ្នក",
+      "emailInvalid": "សូមបញ្ចូលអាសយដ្ឋានអ៊ីមែលឱ្យបានត្រឹមត្រូវ ឧទាហរណ៍ name@company.com",
+      "tooLong": "ព័ត៌មានដែលបានបញ្ចូលវែងពេក សូមសរសេរឱ្យខ្លីបន្តិច"
     },
     "status": {
-      "success": "TODO(client): Khmer translation",
-      "invalid": "TODO(client): Khmer translation",
-      "rateLimited": "TODO(client): Khmer translation",
-      "error": "TODO(client): Khmer translation"
+      "success": "សូមអរគុណ សំណួររបស់អ្នកត្រូវបានផ្ញើទៅកាន់ក្រុមការងារនាំចេញរបស់យើងរួចហើយ",
+      "invalid": "សូមពិនិត្យមើលប្រអប់ដែលបានបង្ហាញសញ្ញាខុស",
+      "rateLimited": "មានការផ្ញើសំណួរច្រើនពេកពីបណ្តាញនេះ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ",
+      "error": "សូមអភ័យទោស មិនអាចផ្ញើសំណួររបស់អ្នកបានទេ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ"
+    },
+    "calendar": {
+      "previous": "ខែមុន",
+      "next": "ខែបន្ទាប់"
     }
   },
   "notFound": {
-    "label": "TODO(client): Khmer translation",
-    "title": "TODO(client): Khmer translation",
-    "text": "TODO(client): Khmer translation",
-    "home": "TODO(client): Khmer translation"
+    "label": "404",
+    "title": "រកមិនឃើញទំព័រ",
+    "text": "ទំព័រដែលអ្នកកំពុងស្វែងរកមិនមាន ឬត្រូវបានផ្លាស់ទី",
+    "home": "ត្រឡប់ទៅទំព័រដើម"
   },
   "footer": {
-    "tagline": "TODO(client): Khmer translation",
-    "explore": "TODO(client): Khmer translation",
-    "contact": "TODO(client): Khmer translation",
-    "follow": "TODO(client): Khmer translation",
-    "phone": "TODO(client): Khmer translation",
-    "addressLine1": "TODO(client): Khmer translation",
-    "addressLine2": "TODO(client): Khmer translation",
-    "facebook": "TODO(client): Khmer translation",
-    "linkedin": "TODO(client): Khmer translation",
-    "instagram": "TODO(client): Khmer translation",
-    "copyright": "TODO(client): Khmer translation",
-    "city": "TODO(client): Khmer translation"
+    "tagline": "ផលិតផលពិសេសពីកម្ពុជាទៅកាន់ពិភពលោក",
+    "explore": "ស្វែងយល់បន្ថែម",
+    "contact": "ព័ត៌មានទំនាក់ទំនង",
+    "follow": "តាមដានពួកយើង",
+    "phone": "(+855) 12 599 754",
+    "addressLine1": "ផ្ទះលេខ 206 ផ្លូវលេខ 63 សង្កាត់បឹងកេងកងទី១",
+    "addressLine2": "ខណ្ឌចំការមន រាជធានីភ្នំពេញ កម្ពុជា 12110",
+    "facebook": "Khmer Organic Cooperative",
+    "linkedin": "Khmer Organic Cooperative",
+    "instagram": "@khmer.organic",
+    "copyright": "© 2026 Khmer Organic Cooperative Co., Ltd",
+    "city": "រាជធានីភ្នំពេញ កម្ពុជា"
   }
 }

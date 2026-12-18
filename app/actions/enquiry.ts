@@ -1,7 +1,6 @@
 "use server";
 
 import { headers } from "next/headers";
-import { Resend } from "resend";
 import {
   enquiryFromFormData,
   validateEnquiry,
@@ -9,24 +8,12 @@ import {
   type EnquiryField,
 } from "@/lib/enquiry-schema";
 import { rateLimit } from "@/lib/rate-limit";
+import { enquiryMessages } from "@/lib/enquiry-telegram";
+import { sendTelegramMessage } from "@/lib/telegram";
 
 export type EnquiryState = {
   status: "idle" | "success" | "invalid" | "rateLimited" | "error";
   errors?: Partial<Record<EnquiryField, EnquiryErrorKey>>;
-};
-
-const LABELS: Record<string, string> = {
-  products: "Product of interest",
-  firstName: "First name",
-  lastName: "Last name",
-  company: "Company",
-  country: "Country",
-  email: "Work email",
-  format: "Required format",
-  quantity: "Estimated quantity",
-  deliveryDate: "Target delivery date",
-  packaging: "Packaging requirements",
-  message: "Message",
 };
 
 export async function sendEnquiry(
@@ -48,38 +35,29 @@ export async function sendEnquiry(
     "unknown";
   if (!rateLimit(ip)) return { status: "rateLimited" };
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.ENQUIRY_TO_EMAIL;
-  const from = process.env.ENQUIRY_FROM_EMAIL;
-  if (!apiKey || !to || !from) {
-    console.error(
-      "Enquiry not sent: RESEND_API_KEY, ENQUIRY_TO_EMAIL or ENQUIRY_FROM_EMAIL is missing.",
-    );
+  const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
+  const chatIds = (process.env.TELEGRAM_CHAT_ID ?? "")
+    .split(",")
+    .map((id) => id.trim())
+    .filter(Boolean);
+  if (!token || chatIds.length === 0) {
+    console.error("Enquiry not sent: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is missing.");
     return { status: "error" };
   }
 
-  const name = [data.firstName, data.lastName].filter(Boolean).join(" ");
-  const text = Object.entries(LABELS)
-    .map(([key, label]) => `${label}: ${data[key as keyof typeof data] || "-"}`)
-    .join("\n");
-
-  try {
-    const resend = new Resend(apiKey);
-    const { error } = await resend.emails.send({
-      from,
-      to: to.split(",").map((address) => address.trim()),
-      replyTo: data.email,
-      subject: `Website enquiry${data.company ? ` from ${data.company}` : name ? ` from ${name}` : ""}`,
-      text,
-    });
-    if (error) {
-      console.error("Resend error:", error.name, error.message);
-      return { status: "error" };
+  const messages = enquiryMessages(data);
+  // Every chat gets the whole enquiry, in order. One chat receiving it counts as sent.
+  const results = await Promise.allSettled(
+    chatIds.map(async (chatId) => {
+      for (const message of messages) await sendTelegramMessage({ token, chatId, ...message });
+    }),
+  );
+  results.forEach((result, i) => {
+    if (result.status === "rejected") {
+      console.error(`Enquiry not delivered to Telegram chat ${chatIds[i]}:`, result.reason);
     }
-  } catch (err) {
-    console.error("Enquiry send failed:", err);
-    return { status: "error" };
-  }
+  });
+  if (!results.some((result) => result.status === "fulfilled")) return { status: "error" };
 
   return { status: "success" };
 }

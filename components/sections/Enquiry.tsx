@@ -1,11 +1,12 @@
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Container } from "@/components/ui/Container";
 import { SectionLabel } from "@/components/ui/SectionLabel";
 import { SplitHeading } from "@/components/ui/SplitHeading";
 import { richTags } from "@/lib/rich";
-// Changed on 2026-12-17 at the client's request. The web copy drops the bottom rows, which hold
-// a "khmer cooperative organic" logo stamped on the photo.
+// Changed on 2026-12-17 at the client's request. The web copy is the original at full width
+// without its bottom rows, which hold a "khmer cooperative organic" logo stamped on the photo
+// (JPEG quality 95).
 import photo from "@/public/images/photos/product-display-basket.jpg";
 import { EnquiryForm, type EnquiryCopy } from "./EnquiryForm";
 
@@ -15,7 +16,7 @@ import { EnquiryForm, type EnquiryCopy } from "./EnquiryForm";
  * photo fills the space beside the form so its bottom lines up with the form.
  */
 export async function Enquiry() {
-  const t = await getTranslations("enquiry");
+  const [t, locale] = await Promise.all([getTranslations("enquiry"), getLocale()]);
   const copy: EnquiryCopy = {
     productsLegend: t("productsLegend"),
     chips: t.raw("chips") as string[],
@@ -25,6 +26,8 @@ export async function Enquiry() {
     honeypot: t("honeypot"),
     errors: t.raw("errors") as EnquiryCopy["errors"],
     status: t.raw("status") as EnquiryCopy["status"],
+    calendar: t.raw("calendar") as EnquiryCopy["calendar"],
+    locale,
   };
 
   return (
@@ -48,6 +51,8 @@ export async function Enquiry() {
             src={photo}
             alt={t("photoAlt")}
             fill
+            // WebP at quality 90, sized for the screen (visually the same as the file, see README).
+            quality={90}
             sizes="(min-width: 1400px) 540px, (min-width: 1024px) 38vw, (min-width: 768px) calc(100vw - 80px), calc(100vw - 40px)"
             // Keep the woven basket in view in the wide phone crop.
             className="object-cover object-[center_70%]"

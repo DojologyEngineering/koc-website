@@ -22,10 +22,11 @@ export async function generateMetadata({
 }: PageProps<"/[locale]/news/[slug]">): Promise<Metadata> {
   const locale = await resolveLocale(params);
   const { slug } = await params;
-  const post = getNews(slug);
+  const post = getNews(slug, locale);
   if (!post) return {};
+  const siteName = locale === "km" ? "សហករណ៍ខ្មែរអ័រហ្គានិក" : "Khmer Organic Cooperative";
   return {
-    title: `${post.title} | Khmer Organic Cooperative`,
+    title: `${post.title} | ${siteName}`,
     description: `${post.event} · ${post.location}`,
     alternates: {
       canonical: `/${locale}/news/${slug}`,
@@ -43,7 +44,7 @@ export async function generateMetadata({
 export default async function NewsStoryPage({ params }: PageProps<"/[locale]/news/[slug]">) {
   const locale = await resolveLocale(params);
   const { slug } = await params;
-  const post = getNews(slug);
+  const post = getNews(slug, locale);
   if (!post) notFound();
   const t = await getTranslations("news");
 
@@ -90,6 +91,7 @@ export default async function NewsStoryPage({ params }: PageProps<"/[locale]/new
               alt={post.imageAlt}
               fill
               preload
+              // WebP at quality 90, sized for the screen (visually the same as the file, see README).
               quality={90}
               sizes="(min-width: 920px) 780px, calc(100vw - 40px)"
               style={{ objectPosition: post.imagePosition }}

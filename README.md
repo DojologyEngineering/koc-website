@@ -28,17 +28,26 @@ Only `sharp` may run install scripts (`pnpm-workspace.yaml`, `allowBuilds`). pnp
 
 ## Environment variables
 
-The enquiry form sends email through [Resend](https://resend.com). Set these in `.env.local` for local work and in the hosting provider's settings for production. Never commit real keys.
+The enquiry form sends each enquiry to Telegram through a bot. Set these in `.env.local` for local work and in the hosting provider's settings for production. Never commit real values.
 
 | Variable | Required | Example |
 |---|---|---|
-| `RESEND_API_KEY` | Yes | `re_...` from resend.com/api-keys |
-| `ENQUIRY_TO_EMAIL` | Yes | `export@khmer-organic.com` (separate several addresses with commas) |
-| `ENQUIRY_FROM_EMAIL` | Yes | `Khmer Organic website <website@khmer-organic.com>` |
+| `TELEGRAM_BOT_TOKEN` | Yes | `123456789:AA...` from @BotFather |
+| `TELEGRAM_CHAT_ID` | Yes | `-1001234567890` (a group) or `123456789` (a person); separate several chats with commas |
 
-- **Sender domain:** `ENQUIRY_FROM_EMAIL` must use a domain verified in Resend. For a local test you can use `onboarding@resend.dev`, which only delivers to your own Resend account address.
-- **Missing values:** if any of the three is missing, the form shows an error message and logs the reason on the server. Nothing is sent.
-- **Reply-to:** the visitor's email is set as `replyTo`, so replying to an enquiry answers the buyer directly.
+**Setting up the bot:**
+
+1. Copy `.env.example` to `.env.local` and paste the bot token into `TELEGRAM_BOT_TOKEN`.
+2. Decide who receives enquiries:
+   - **a team group (recommended):** add the bot to the group, then send any message in the group;
+   - **one person:** that person opens the bot in Telegram and presses **Start**.
+3. Run `pnpm telegram:chat-id`. It lists the chats that messaged the bot; put the right ID in `TELEGRAM_CHAT_ID`.
+4. Restart `pnpm dev` (or redeploy) and send a test enquiry from the site.
+
+- **Message:** one message with English labels: who it is from and the products first (so the notification is useful), then Contact, Request and the visitor's message, and which language page it came from. Empty fields are left out. A very long message from the visitor follows in extra messages (Telegram allows 4,096 characters per message). The layout is in `lib/enquiry-telegram.ts`.
+- **Replying:** the buyer's work email is in the message; tap it to write back.
+- **Missing values:** if either variable is missing, the form shows an error message and logs the reason on the server. Nothing is sent.
+- **Several chats:** each chat gets the whole enquiry. The visitor sees success if at least one chat received it; failures are logged.
 
 **Spam and abuse protection:**
 
@@ -108,11 +117,24 @@ public/images/        all client images, unchanged
 Each product panel shows a photo slider (arrows, a counter, swipe on phones). A product with one photo shows it without arrows.
 
 1. **Originals:** `assets/photos/products/<product>/` (`pepper`, `cashews`, `palm-sugar`, `chili`, `honey`). The number in each file name is the order chosen by the client.
-2. **Web copies:** `public/images/photos/products/<product>/`, as JPEG.
-   - **Lifestyle photos** (the first photo of each product) are only converted and resized to 1600px wide.
-   - **Packshots** are cropped to 5:4 with the product centred, at about 62% of the frame height and in the upper part of the frame, because the panel's text card covers the bottom of the photo. Where the original is too small for that framing, its studio backdrop is extended.
-   - The black pepper bag came as a cutout, so it was set on the backdrop of the red pepper photo.
+2. **Web copies:** `public/images/photos/products/<product>/`.
+   - **Lifestyle photos** (the first photo of each product) are only converted from PNG to JPEG at full size (quality 92, 4:4:4).
+   - **Studio packshots** (pepper bags and grinders, cashew bag and jars, palm sugar, honey; originals 4898x6531) are only trimmed of empty backdrop (the top 14% and bottom 6%) and resized to 1500px tall, JPEG quality 92. Nothing is added to the photo.
+   - They are portrait and the slider frame is landscape, so each packshot is shown whole (`object-fit: contain`) above the panel's text card. The slide around it continues the photo's own backdrop: the colours of its left and right edges, top to bottom, are in `content/product-backdrops.ts` (the `backdrop` of each `gallery` entry).
+   - New or replaced packshot: make the web copy the same way, then sample its edge colours into `content/product-backdrops.ts` (12 stops a side, plus the average of its bottom rows as `floor`).
 3. **Code:** in `content/products.ts`, `image` is the first photo and `gallery` lists the rest in order, each with alt text.
+
+## Image quality
+
+Images keep their quality while each visitor downloads only what their screen needs:
+
+- **Photos** go through the Next.js optimiser as **WebP at quality 90**, sized for the screen (`sizes`). AVIF is off: at the same quality it smoothed fine texture in these photos. Measured against the originals at display size, WebP 90 scores 41 to 44 dB PSNR (visually the same), at about half the bytes, and phones get smaller files.
+- **Served as is** (`unoptimized`):
+  - the hero photo, which is the client's original file (the largest contentful paint, 354 KB);
+  - the pepper tasting circles, which are already the size they are shown at;
+  - graphics (logo, product badges, certification logos, partner logos, award laurel). These are lossless PNGs resized from `assets/` to about 2x their desktop and 3x their phone display height (badges 100px, certifications 120px, partners and logo 144px tall), so they stay crisp without lossy compression.
+- **Web copies** are the original file where no crop is needed, otherwise a crop of the original at JPEG quality 95. Product photos are described under "Product photos".
+- Many originals are small or already compressed (social media copies). For sharper photos, ask the client for camera originals (see "Open items").
 
 ## Fonts
 
@@ -158,7 +180,7 @@ These need an answer or files from Khmer Organic Cooperative. Each one is also m
    - BIOFACH in `Berlin` (it is held in Nuremberg)
    - `Chamkamon` (usually spelled Chamkarmon)
    - `SIAL 2024/ upcoming 2026` (the 2026 fair has already taken place)
-4. **Primary email** for enquiries: export@ or sales@ (`ENQUIRY_TO_EMAIL`).
+4. **Enquiry recipients:** which Telegram group or people receive enquiries (`TELEGRAM_CHAT_ID`).
 5. **Social links:** check the Facebook address. It is spelled `khmerorgnaiccooperative` ("orgnaic"), exactly as given (`lib/site.ts`).
 6. **Honey:** the harvesting season and the growing region (`content/products.ts`).
 7. **News:** story text and any extra photos for SIAL Paris, ANUGA 2025 and BIOFACH 2024 (`content/news/`). Then set `NEWS_INDEXABLE = true`.
@@ -169,7 +191,5 @@ These need an answer or files from Khmer Organic Cooperative. Each one is also m
    - a native speaker's review of the Khmer UI strings;
    - official Khmer text for everything else (`messages/km.json`);
    - a Khmer version of the share image, which is English on both languages for now.
-10. **High-resolution original photos** (these look soft on large screens):
-    - the pepper bag photos (black 455px, red 900px, white 855px) and the cashew jar photos (800px) in `assets/photos/products/`
-    - the three news photos (about 512px wide; the web copies are enlarged 2x and lightly sharpened as a stopgap)
+10. **High-resolution original photos** (these look soft on large screens): the three news photos (about 512px wide; the web copies are enlarged 2x and lightly sharpened as a stopgap).
 11. **Fonts:** licensed web fonts for Helvetica and Kbeung Ek, if the client wants the exact brand fonts.

@@ -110,6 +110,8 @@ export async function Hero() {
                 alt={t("photoAlt")}
                 fill
                 preload
+                // The client's original file exactly (2048x1365, 360 KB), no re-compression.
+                unoptimized
                 sizes="(min-width: 1280px) 540px, (min-width: 1024px) 45vw, (min-width: 580px) 540px, calc(100vw - 40px)"
                 // Landscape photo in a square: keep both grinder tags and the red bag in view.
                 className="object-cover object-[45%_50%]"
@@ -117,7 +119,9 @@ export async function Hero() {
             </div>
             {/* Seal: half over the photo on purpose; hidden below 900px. */}
             <div className="absolute top-[12%] left-[calc(-1*min(60px,4vw))] hidden size-28 min-[900px]:block">
+              {/* lang="en": the seal stays English, so the Khmer letter-spacing reset must not apply. */}
               <svg
+                lang="en"
                 viewBox="0 0 200 200"
                 aria-hidden="true"
                 className="block size-full animate-spin-slow"

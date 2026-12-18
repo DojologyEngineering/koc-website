@@ -58,6 +58,8 @@ export async function Guarantee() {
                     src={c.src}
                     alt={c.alt}
                     height={c.height}
+                    // Graphic: lossless PNG already sized for the screen (README "Image quality").
+                    unoptimized
                     // About 40px tall on phones, design size from md.
                     style={{ "--h": `${c.height}px` } as React.CSSProperties}
                     className="h-[calc(var(--h)*0.69)] w-auto max-w-full object-contain md:h-(--h)"

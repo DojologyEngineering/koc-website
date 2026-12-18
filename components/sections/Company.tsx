@@ -31,6 +31,8 @@ export async function Company() {
               src={photo}
               alt={t("photoAlt")}
               fill
+              // WebP at quality 90, sized for the screen (visually the same as the file, see README).
+              quality={90}
               sizes="(min-width: 1400px) 640px, (min-width: 1024px) 45vw, (min-width: 768px) calc(100vw - 80px), calc(100vw - 40px)"
               className="object-cover"
             />

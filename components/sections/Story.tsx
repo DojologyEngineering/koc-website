@@ -90,6 +90,8 @@ export async function Story() {
                   src={laurel}
                   alt=""
                   width={300}
+                  // Graphic: the PNG as is. Lossy re-compression softens edges and small text.
+                  unoptimized
                   className="absolute inset-0 size-full object-contain"
                 />
                 {/* Text scales with the laurel (container query units) so it always stays inside. */}

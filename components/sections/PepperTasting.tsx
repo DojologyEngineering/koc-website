@@ -42,7 +42,8 @@ export async function PepperTasting() {
                   alt={note.alt}
                   fill
                   sizes="(min-width: 1024px) 300px, (min-width: 768px) 200px, 220px"
-                  quality={90}
+                  // The web copy as is: it is already the size it is shown at, so resizing saves nothing.
+                  unoptimized
                   className="object-cover"
                 />
               </div>

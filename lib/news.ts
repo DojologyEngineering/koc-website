@@ -29,6 +29,13 @@ const frontMatterSchema = z.object({
   draft: z.boolean(),
   /** Display order on the home page and the news list (lowest first). */
   order: z.number().int(),
+  titleKm: z.string().min(1).optional(),
+  titleEmphasisKm: z.string().optional(),
+  eventKm: z.string().min(1).optional(),
+  locationKm: z.string().min(1).optional(),
+  imageAltKm: z.string().min(1).optional(),
+  excerptKm: z.string().min(1).optional(),
+  bodyKm: z.string().min(1).optional(),
 });
 
 export type NewsPost = z.infer<typeof frontMatterSchema> & {
@@ -46,18 +53,33 @@ function readPost(file: string): NewsPost {
   return { ...result.data, slug: file.replace(/\.mdx$/, ""), body: content };
 }
 
+function localizePost(post: NewsPost, locale?: string): NewsPost {
+  if (locale !== "km") return post;
+  return {
+    ...post,
+    title: post.titleKm ?? post.title,
+    titleEmphasis: post.titleKm ? post.titleEmphasisKm : post.titleEmphasis,
+    event: post.eventKm ?? post.event,
+    location: post.locationKm ?? post.location,
+    imageAlt: post.imageAltKm ?? post.imageAlt,
+    excerpt: post.excerptKm ?? post.excerpt,
+    body: post.bodyKm ?? post.body,
+  };
+}
+
 /** All published posts, featured first, then by `order`. */
-export function getAllNews(): NewsPost[] {
+export function getAllNews(locale?: string): NewsPost[] {
   return fs
     .readdirSync(NEWS_DIR)
     .filter((file) => file.endsWith(".mdx"))
     .map(readPost)
     .filter((post) => !post.draft)
-    .sort((a, b) => Number(b.featured) - Number(a.featured) || a.order - b.order);
+    .sort((a, b) => Number(b.featured) - Number(a.featured) || a.order - b.order)
+    .map((post) => localizePost(post, locale));
 }
 
-export function getNews(slug: string): NewsPost | undefined {
-  return getAllNews().find((post) => post.slug === slug);
+export function getNews(slug: string, locale?: string): NewsPost | undefined {
+  return getAllNews(locale).find((post) => post.slug === slug);
 }
 
 /** Splits a title into [before, emphasis, after] for the bold phrase. */

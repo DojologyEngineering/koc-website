@@ -243,6 +243,10 @@
       "invalid": "Please check the highlighted field.",
       "rateLimited": "Too many enquiries were sent from this connection. Please try again later.",
       "error": "Sorry, your enquiry could not be sent. Please try again later."
+    },
+    "calendar": {
+      "previous": "Previous month",
+      "next": "Next month"
     }
   },
   "notFound": {

@@ -26,6 +26,7 @@ Read this whole brief before writing code. Then read `design/homepage-design.dc.
 - **Fonts: `next/font/local`** for Kantumruy Pro (Khmer). Download the font files from Google Fonts or `@fontsource/kantumruy-pro` into `app/fonts/` so nothing loads from Google at runtime. English uses a system Helvetica stack (section 4).
 - **Content:** products and news as typed data/MDX in the repo, so the client can add news posts later without touching components. Use MDX via `@next/mdx` or `next-mdx-remote` with `gray-matter` front matter for news, and a typed `content/products.ts` for products. Validate with `zod`.
 - **Enquiry form:** a Next.js **Server Action** (or `app/api/enquiry/route.ts`) that validates with `zod` and sends an email through **Resend** (`RESEND_API_KEY`, `ENQUIRY_TO_EMAIL` env vars, documented in `.env.example`). Add a honeypot field and basic rate limiting. Do not invent or commit any API key.
+  - **Changed on 2026-12-18 at the project owner's request:** enquiries go to a Telegram bot instead of Resend email (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`; see README "Environment variables").
 - **Animations:** CSS first (Tailwind + keyframes in `globals.css`), plus a tiny `IntersectionObserver` hook for scroll reveals. Do not add Framer Motion or another animation library unless something genuinely cannot be done in CSS.
 - **SEO tooling:** Next.js Metadata API (`generateMetadata`), `app/sitemap.ts`, `app/robots.ts`, `opengraph-image.tsx` (or a static OG image), JSON-LD via a `<script type="application/ld+json">` in the layout.
 - **Quality:** ESLint (`next/core-web-vitals`), Prettier with `prettier-plugin-tailwindcss`, `tsc --noEmit` clean.
@@ -296,6 +297,8 @@ Where each photo is used (match the design's `object-position` values):
 **Enquiry photo (changed on 2026-12-17 at the client's request):** `product-display-basket.jpg` replaces `cashew-apples-on-tree.jpg`. Its web copy drops the bottom rows, which hold a logo stamped on the photo.
 
 **Value chain (changed on 2026-12-17 at the client's request):** 01 `pepper-harvest-vine.jpg`, 02 `pepper-drying-hands.png`, 03 `gift-boxes.jpg`, 04 `shop-cashew-display.jpg` replace the four photos above. The web copies of 01, 03 and 04 drop the bottom rows that hold a "khmer Organic SHOP" watermark.
+
+**Product packshots (changed on 2026-12-18 at the client's request):** the client replaced the packshots in `assets/photos/products/` with full-size studio photos and added three pepper grinders and two more cashew packshots. Sliders: pepper 1, bags 2 to 4, then the black, red and white grinders; cashews 1 to 6; palm sugar and honey unchanged. Packshots are shown whole on their own backdrop (see README "Product photos").
 
 **Unused photos (removed on 2026-12-17):** the photos replaced above, plus `cashew-jars-final-product.jpg` and the three `pepper-grinder-*.jpg`, are no longer in the repo or in `public/`. The table above still lists them as the original plan.
 

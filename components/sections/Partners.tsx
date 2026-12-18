@@ -36,6 +36,8 @@ export async function Partners() {
                 src={partner.logo}
                 alt={partner.name}
                 height={72}
+                // Graphic: lossless PNG already sized for the screen (README "Image quality").
+                unoptimized
                 className="h-auto max-h-12 w-auto max-w-full object-contain lg:max-h-[72px]"
               />
             </li>

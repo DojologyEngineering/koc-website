@@ -11,7 +11,8 @@ import packaging from "@/public/images/photos/gift-boxes.jpg";
 import distribution from "@/public/images/photos/shop-cashew-display.jpg";
 
 // Photos changed on 2026-12-17 at the client's request. The web copies of the shop photos
-// drop their bottom rows, which hold a "khmer Organic SHOP" watermark.
+// drop their bottom rows, which hold a "khmer Organic SHOP" watermark (JPEG quality 95; the
+// drying-hands PNG as JPEG quality 92).
 const PHOTOS = [
   { src: sourcing, position: "right center" }, // keep the farmer in the tall crop
   { src: processing, position: "center 55%" },
@@ -48,6 +49,8 @@ export async function ValueChain() {
                   src={PHOTOS[i].src}
                   alt={step.alt}
                   fill
+                  // WebP at quality 90, sized for the screen (visually the same as the file, see README).
+                  quality={90}
                   sizes="(min-width: 1400px) 310px, (min-width: 1024px) 22vw, (min-width: 640px) 45vw, calc(100vw - 40px)"
                   style={{ objectPosition: PHOTOS[i].position }}
                   className="object-cover"

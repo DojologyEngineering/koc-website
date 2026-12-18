@@ -1,6 +1,6 @@
 import clsx from "clsx";
 import Image from "next/image";
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getAllNews, splitTitle, type NewsPost } from "@/lib/news";
 import { Container } from "@/components/ui/Container";
@@ -44,6 +44,7 @@ export function NewsCard({
           src={post.image}
           alt={post.imageAlt}
           fill
+          // WebP at quality 90, sized for the screen (visually the same as the file, see README).
           quality={90}
           sizes="(min-width: 1400px) 420px, (min-width: 1024px) 30vw, (min-width: 768px) 45vw, calc(100vw - 40px)"
           style={{ objectPosition: post.imagePosition }}
@@ -71,8 +72,8 @@ export function NewsCard({
 }
 
 export async function News() {
-  const t = await getTranslations("news");
-  const posts = getAllNews().slice(0, 3);
+  const [t, locale] = await Promise.all([getTranslations("news"), getLocale()]);
+  const posts = getAllNews(locale).slice(0, 3);
 
   return (
     <section id="news" className="bg-cream py-[72px] md:py-24 lg:py-[140px]">

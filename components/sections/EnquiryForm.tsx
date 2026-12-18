@@ -1,7 +1,14 @@
 "use client";
 
 import clsx from "clsx";
-import { useActionState, useRef, useState, startTransition, type FormEvent } from "react";
+import {
+  useActionState,
+  useEffect,
+  useRef,
+  useState,
+  startTransition,
+  type FormEvent,
+} from "react";
 import { sendEnquiry, type EnquiryState } from "@/app/actions/enquiry";
 import {
   enquiryFromFormData,
@@ -9,6 +16,8 @@ import {
   type EnquiryErrorKey,
   type EnquiryField,
 } from "@/lib/enquiry-schema";
+import type { CalendarCopy } from "./DeliveryCalendar";
+import { DeliveryDateField } from "./DeliveryDateField";
 
 export type EnquiryCopy = {
   productsLegend: string;
@@ -31,6 +40,9 @@ export type EnquiryCopy = {
   honeypot: string;
   errors: Record<EnquiryErrorKey, string>;
   status: Record<"success" | "invalid" | "rateLimited" | "error", string>;
+  calendar: CalendarCopy;
+  /** Page language, for the calendar's month and day names. */
+  locale: string;
 };
 
 type FieldDef = {
@@ -51,12 +63,15 @@ const FIELDS: FieldDef[] = [
   { name: "email", type: "email", autoComplete: "email", full: true, required: true },
   { name: "format" },
   { name: "quantity" },
+  // Rendered as DeliveryDateField: a calendar in the site's style.
   { name: "deliveryDate" },
   { name: "packaging" },
   { name: "message", textarea: true, full: true },
 ];
 
 const initialState: EnquiryState = { status: "idle" };
+/** How long the success note shows; matches --animate-sent-pop in globals.css. */
+const SENT_NOTE_MS = 5500;
 
 /** Floating label: sits in the field, moves up and shrinks when focused or filled. */
 const labelClass = clsx(
@@ -116,7 +131,17 @@ export function EnquiryForm({ copy }: { copy: EnquiryCopy }) {
       current.includes(chip) ? current.filter((c) => c !== chip) : [...current, chip],
     );
 
-  const statusMessage = state.status !== "idle" && !isPending ? copy.status[state.status] : "";
+  // The success note pops in, then disappears after 5.5 seconds (a timer, so it also goes
+  // with reduced motion, where the animation is off). Error notes stay until the next send.
+  const [dismissed, setDismissed] = useState<EnquiryState | null>(null);
+  const sent = state.status === "success";
+  useEffect(() => {
+    if (!sent) return;
+    const timer = window.setTimeout(() => setDismissed(state), SENT_NOTE_MS);
+    return () => window.clearTimeout(timer);
+  }, [sent, state]);
+  const statusMessage =
+    state.status !== "idle" && !isPending && state !== dismissed ? copy.status[state.status] : "";
 
   return (
     <form
@@ -167,7 +192,16 @@ export function EnquiryForm({ copy }: { copy: EnquiryCopy }) {
           };
           return (
             <div key={field.name} className={clsx("relative", field.full && "sm:col-span-2")}>
-              {field.textarea ? (
+              {field.name === "deliveryDate" ? (
+                <DeliveryDateField
+                  id={id}
+                  name={field.name}
+                  label={copy.fields[field.name]}
+                  locale={copy.locale}
+                  copy={copy.calendar}
+                  className={inputClass}
+                />
+              ) : field.textarea ? (
                 <textarea {...common} rows={3} className={clsx(inputClass, "min-h-24 resize-y")} />
               ) : (
                 <input
@@ -177,9 +211,11 @@ export function EnquiryForm({ copy }: { copy: EnquiryCopy }) {
                   className={inputClass}
                 />
               )}
-              <label htmlFor={id} className={labelClass}>
-                {copy.fields[field.name]}
-              </label>
+              {field.name !== "deliveryDate" && (
+                <label htmlFor={id} className={labelClass}>
+                  {copy.fields[field.name]}
+                </label>
+              )}
               {errorKey && (
                 <p
                   id={`${id}-error`}
@@ -245,10 +281,16 @@ export function EnquiryForm({ copy }: { copy: EnquiryCopy }) {
         className={clsx(
           "text-[15px]",
           statusMessage && "mt-6",
-          state.status === "success" ? "text-green-700" : "font-semibold text-ink",
+          sent ? "text-green-700" : "font-semibold text-ink",
         )}
       >
-        {statusMessage}
+        {statusMessage && sent ? (
+          <span className="inline-block origin-left animate-sent-pop motion-reduce:animate-sent-fade">
+            {statusMessage}
+          </span>
+        ) : (
+          statusMessage
+        )}
       </p>
     </form>
   );

@@ -15,6 +15,8 @@ export async function Statement() {
         src={photo}
         alt={t("photoAlt")}
         fill
+        // WebP at quality 90, sized for the screen (visually the same as the file, see README).
+        quality={90}
         sizes="100vw"
         className="parallax object-cover object-[center_30%] md:!top-[-8%] md:!h-[116%]"
       />
